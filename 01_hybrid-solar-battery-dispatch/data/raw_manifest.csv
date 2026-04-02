@@ -1,0 +1,3 @@
+dataset,file,sha256,source_url
+NYISO DAM zonal archive,data\raw\nyiso_damlbmp_zone_202508_archive.zip,0428dcfeeb1507c54a894ad3296a1dce7eb646c211444809e27479fc1082e337,https://mis.nyiso.com/public/csv/damlbmp/20250801damlbmp_zone_csv.zip
+NASA POWER hourly irradiance,data\raw\nasa_power_albany_202508.csv,5e6b48d391cd1ef94ba7368557f99d5c4d3aae00331e5b04600bc2a3c24aa0ab,https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=-73.75&latitude=42.65&start=20250801&end=20250831&format=CSV&time-standard=LST

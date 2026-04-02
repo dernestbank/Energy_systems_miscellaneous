@@ -1,0 +1,436 @@
+{
+  "filter": 125,
+  "region": "DE",
+  "label": "Photovoltaic forecast generation",
+  "unit": "MWh_per_hour",
+  "index_url": "https://www.smard.de/app/chart_data/125/DE/index_hour.json",
+  "windows": [
+    {
+      "timestamp": 1735513200000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1735513200000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1736010381406
+      }
+    },
+    {
+      "timestamp": 1736118000000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1736118000000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1736615176067
+      }
+    },
+    {
+      "timestamp": 1736722800000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1736722800000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1737220087015
+      }
+    },
+    {
+      "timestamp": 1737327600000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1737327600000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1737976679110
+      }
+    },
+    {
+      "timestamp": 1737932400000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1737932400000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1738429573022
+      }
+    },
+    {
+      "timestamp": 1738537200000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1738537200000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1739034645245
+      }
+    },
+    {
+      "timestamp": 1739142000000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1739142000000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1739639180154
+      }
+    },
+    {
+      "timestamp": 1739746800000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1739746800000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1740243988198
+      }
+    },
+    {
+      "timestamp": 1740351600000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1740351600000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1741264598997
+      }
+    },
+    {
+      "timestamp": 1740956400000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1740956400000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1741453670179
+      }
+    },
+    {
+      "timestamp": 1741561200000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1741561200000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1742058367920
+      }
+    },
+    {
+      "timestamp": 1742166000000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1742166000000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1742663171487
+      }
+    },
+    {
+      "timestamp": 1742770800000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1742770800000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1743268064146
+      }
+    },
+    {
+      "timestamp": 1743372000000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1743372000000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1743869620579
+      }
+    },
+    {
+      "timestamp": 1743976800000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1743976800000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1744473987378
+      }
+    },
+    {
+      "timestamp": 1744581600000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1744581600000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1745078942749
+      }
+    },
+    {
+      "timestamp": 1745186400000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1745186400000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1745683731285
+      }
+    },
+    {
+      "timestamp": 1745791200000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1745791200000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1746547955897
+      }
+    },
+    {
+      "timestamp": 1746396000000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1746396000000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1747054719799
+      }
+    },
+    {
+      "timestamp": 1747000800000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1747000800000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1747497986736
+      }
+    },
+    {
+      "timestamp": 1747605600000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1747605600000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1748102757365
+      }
+    },
+    {
+      "timestamp": 1748210400000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1748210400000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1748707550683
+      }
+    },
+    {
+      "timestamp": 1748815200000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1748815200000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1749312363866
+      }
+    },
+    {
+      "timestamp": 1749420000000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1749420000000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1749917191309
+      }
+    },
+    {
+      "timestamp": 1750024800000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1750024800000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1750521965624
+      }
+    },
+    {
+      "timestamp": 1750629600000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1750629600000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1751126759846
+      }
+    },
+    {
+      "timestamp": 1751234400000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1751234400000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1751731562613
+      }
+    },
+    {
+      "timestamp": 1751839200000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1751839200000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1752336383419
+      }
+    },
+    {
+      "timestamp": 1752444000000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1752444000000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1752941153785
+      }
+    },
+    {
+      "timestamp": 1753048800000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1753048800000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1753546015447
+      }
+    },
+    {
+      "timestamp": 1753653600000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1753653600000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1754150757123
+      }
+    },
+    {
+      "timestamp": 1754258400000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1754258400000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1755157481782
+      }
+    },
+    {
+      "timestamp": 1754863200000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1754863200000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1755360462611
+      }
+    },
+    {
+      "timestamp": 1755468000000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1755468000000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1755965259603
+      }
+    },
+    {
+      "timestamp": 1756072800000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1756072800000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1756569946743
+      }
+    },
+    {
+      "timestamp": 1756677600000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1756677600000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1757175237074
+      }
+    },
+    {
+      "timestamp": 1757282400000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1757282400000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1757779570709
+      }
+    },
+    {
+      "timestamp": 1757887200000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1757887200000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1758384358992
+      }
+    },
+    {
+      "timestamp": 1758492000000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1758492000000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1758989154607
+      }
+    },
+    {
+      "timestamp": 1759096800000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1759096800000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1759593963414
+      }
+    },
+    {
+      "timestamp": 1759701600000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1759701600000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1760198783483
+      }
+    },
+    {
+      "timestamp": 1760306400000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1760306400000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1760803612501
+      }
+    },
+    {
+      "timestamp": 1760911200000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1760911200000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1761514358886
+      }
+    },
+    {
+      "timestamp": 1761519600000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1761519600000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1762159078370
+      }
+    },
+    {
+      "timestamp": 1762124400000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1762124400000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1762621567906
+      }
+    },
+    {
+      "timestamp": 1762729200000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1762729200000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1763226387975
+      }
+    },
+    {
+      "timestamp": 1763334000000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1763334000000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1763831160824
+      }
+    },
+    {
+      "timestamp": 1763938800000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1763938800000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1764435965977
+      }
+    },
+    {
+      "timestamp": 1764543600000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1764543600000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1765526412145
+      }
+    },
+    {
+      "timestamp": 1765148400000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1765148400000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1765645606271
+      }
+    },
+    {
+      "timestamp": 1765753200000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1765753200000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1766250369613
+      }
+    },
+    {
+      "timestamp": 1766358000000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1766358000000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1766855189425
+      }
+    },
+    {
+      "timestamp": 1766962800000,
+      "url": "https://www.smard.de/app/chart_data/125/DE/125_DE_hour_1766962800000.json",
+      "meta_data": {
+        "version": 1,
+        "created": 1767459981291
+      }
+    }
+  ],
+  "rows": 8760,
+  "start": "2025-01-01 00:00:00+00:00",
+  "end": "2025-12-31 23:00:00+00:00"
+}

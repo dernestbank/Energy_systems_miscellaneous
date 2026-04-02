@@ -1,0 +1,14 @@
+dataset,file,sha256,source_url
+NYISO DAM zonal archive,data\raw\nyiso_damlbmp_zone_202501_archive.zip,dd0de661a2eb63ee43c9e9ffa9cb4e73409e345b5751b5e5eb39e1f15897a1ca,https://mis.nyiso.com/public/csv/damlbmp/20250101damlbmp_zone_csv.zip
+NYISO DAM zonal archive,data\raw\nyiso_damlbmp_zone_202502_archive.zip,52e0e2e4e69cbe6128886406cc0c4413f0c573453d0ad3afaa13e71ab493131a,https://mis.nyiso.com/public/csv/damlbmp/20250201damlbmp_zone_csv.zip
+NYISO DAM zonal archive,data\raw\nyiso_damlbmp_zone_202503_archive.zip,b9a2c9e74f2916c16919ba3b2d880667c02b017b085b5813dbdeb1c556222044,https://mis.nyiso.com/public/csv/damlbmp/20250301damlbmp_zone_csv.zip
+NYISO DAM zonal archive,data\raw\nyiso_damlbmp_zone_202504_archive.zip,f8d7d67d364f9eefd306d4b509d8ea3a0e68b95ea926fb779ef592304ac810bc,https://mis.nyiso.com/public/csv/damlbmp/20250401damlbmp_zone_csv.zip
+NYISO DAM zonal archive,data\raw\nyiso_damlbmp_zone_202505_archive.zip,9cb2e545d4219947619ef68813b84a25bd48e7cb51fafe7b4a9769b46a4791ff,https://mis.nyiso.com/public/csv/damlbmp/20250501damlbmp_zone_csv.zip
+NYISO DAM zonal archive,data\raw\nyiso_damlbmp_zone_202506_archive.zip,d61ac54ab24e2ab72bb2261243febf9d1ced25d19dd5965500333eef9b042b13,https://mis.nyiso.com/public/csv/damlbmp/20250601damlbmp_zone_csv.zip
+NYISO DAM zonal archive,data\raw\nyiso_damlbmp_zone_202507_archive.zip,7d1ab5b53bbf60fda665e291411aacd5eb69cdbe92353ffb6475cf0d75eff8fe,https://mis.nyiso.com/public/csv/damlbmp/20250701damlbmp_zone_csv.zip
+NYISO DAM zonal archive,data\raw\nyiso_damlbmp_zone_202508_archive.zip,0428dcfeeb1507c54a894ad3296a1dce7eb646c211444809e27479fc1082e337,https://mis.nyiso.com/public/csv/damlbmp/20250801damlbmp_zone_csv.zip
+NYISO DAM zonal archive,data\raw\nyiso_damlbmp_zone_202509_archive.zip,5fcaf4eccb54522abae69b9e21d53cefa6e04d5fd81e1e9d974a3555017862d8,https://mis.nyiso.com/public/csv/damlbmp/20250901damlbmp_zone_csv.zip
+NYISO DAM zonal archive,data\raw\nyiso_damlbmp_zone_202510_archive.zip,d328abff79d49ddf0300b31102a54ac8188e387f28423b9add78aadb08db9cde,https://mis.nyiso.com/public/csv/damlbmp/20251001damlbmp_zone_csv.zip
+NYISO DAM zonal archive,data\raw\nyiso_damlbmp_zone_202511_archive.zip,a7761c608e37da08982b9514929726318f46faf3ec4920933dabbb9476ce8698,https://mis.nyiso.com/public/csv/damlbmp/20251101damlbmp_zone_csv.zip
+NYISO DAM zonal archive,data\raw\nyiso_damlbmp_zone_202512_archive.zip,c4ea75c17f000ffa0a03196ebc7ed83cb3870c2b0c6e82c749ade312902a9cb9,https://mis.nyiso.com/public/csv/damlbmp/20251201damlbmp_zone_csv.zip
+NASA POWER hourly irradiance,data\raw\nasa_power_albany_2025_utc.csv,2b754a0437f5bf61ea89ad03e84aa549e76bf3689eb11c9b6ffec2510eb8e643,https://power.larc.nasa.gov/api/temporal/hourly/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude=-73.75&latitude=42.65&start=20250101&end=20251231&format=CSV&time-standard=UTC
