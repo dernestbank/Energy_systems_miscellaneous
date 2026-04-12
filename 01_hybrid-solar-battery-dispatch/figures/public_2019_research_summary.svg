@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680">
+<rect width="1100" height="680" fill="white"/>
+<text x="40" y="44" font-family="Arial" font-size="26" font-weight="bold">2019 DE-LU solar + BESS dispatch study (362 complete days)</text>
+<text x="40" y="77" font-family="Arial" font-size="14">OPSD/ENTSO-E day-ahead prices + German solar profile; 4.5 MW PV, 3 MW export, 2 MW / 4 MWh BESS</text>
+<text x="40" y="148" font-family="Arial" font-size="15">Solar only</text>
+<rect x="285" y="125" width="579.2" height="34" fill="#4b7bec"/>
+<text x="879.2" y="149" font-family="Arial" font-size="14">EUR 135,807</text>
+<text x="40" y="238" font-family="Arial" font-size="15">Co-located BESS</text>
+<rect x="285" y="215" width="601.5" height="34" fill="#4b7bec"/>
+<text x="901.5" y="239" font-family="Arial" font-size="14">EUR 141,014</text>
+<text x="40" y="328" font-family="Arial" font-size="15">Merchant grid-charge enabled</text>
+<rect x="285" y="305" width="680.0" height="34" fill="#4b7bec"/>
+<text x="980.0" y="329" font-family="Arial" font-size="14">EUR 159,428</text>
+<text x="40" y="440" font-family="Arial" font-size="15">Co-located uplift: EUR 5,208 over 362 days</text>
+<text x="40" y="470" font-family="Arial" font-size="15">Curtailment reduction: 61.4 MWh (50.8%)</text>
+<text x="40" y="500" font-family="Arial" font-size="15">Co-located equivalent full cycles: 154.6</text>
+<text x="40" y="530" font-family="Arial" font-size="15">15-y breakeven installed CAPEX under explicit 7%/2.5% assumptions: EUR 10/kWh</text>
+<text x="40" y="590" font-family="Arial" font-size="12">Research screening only: historical European energy-market revenues; no ancillary-service capacity, imbalance, tax, network charge, PPA or subsidy revenue.</text>
+<text x="40" y="615" font-family="Arial" font-size="12">Three source-data days were excluded rather than imputed. Grid-charge case expands the feasible set and is reported separately from co-located solar-only charging.</text>
+</svg>
