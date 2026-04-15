@@ -1,0 +1,11 @@
+{
+  "days": 365,
+  "spearman_forecast_MAE_vs_value_loss": 0.618488006510491,
+  "spearman_p_value": 6.692146558223224e-40,
+  "pearson_forecast_MAE_vs_value_loss": 0.7001544087178786,
+  "pearson_p_value": 4.632657776755694e-55,
+  "max_daily_value_loss_eur": 584.2514774839376,
+  "max_loss_date": "2025-10-10",
+  "median_daily_value_loss_eur": 59.69722894084771,
+  "p95_daily_value_loss_eur": 246.60643840635535
+}

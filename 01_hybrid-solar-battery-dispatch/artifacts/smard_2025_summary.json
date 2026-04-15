@@ -1,0 +1,54 @@
+{
+  "source_reconciliation": {
+    "rows": 8760,
+    "pv_actual_sum_TWh": 73.78383656999999,
+    "published_2025_solar_TWh_rounded": 74.1,
+    "solar_relative_diff_pct_vs_74p1": -0.42667129554656297,
+    "mean_day_ahead_price_eur_mwh": 89.32831849315069,
+    "published_mean_day_ahead_price_eur_mwh": 89.32,
+    "price_mean_abs_diff": 0.008318493150696327,
+    "negative_price_hours": 573,
+    "published_negative_price_hours": 573,
+    "forecast_MAE_GW_all_hours": 0.6773108367579909,
+    "forecast_RMSE_GW_all_hours": 1.338135188618204,
+    "forecast_wMAPE_pct_all_hours": 8.041385763901054,
+    "forecast_wMAPE_pct_daylight_proxy": 7.960026913581239,
+    "actual_peak_source_MWh_per_h": 52132.25,
+    "proxy_scale_MW_per_source_MWh": 8.631892926163747e-05
+  },
+  "case": {
+    "pv_proxy_nameplate_mw": 4.5,
+    "battery_power_mw": 2.0,
+    "battery_energy_mwh": 4.0,
+    "eta_charge": 0.95,
+    "eta_discharge": 0.95,
+    "initial_terminal_soc_mwh": 2.0,
+    "export_limit_mw": 3.0,
+    "degradation_eur_per_mwh_throughput": 5.0,
+    "forecast_deviation_penalty_eur_per_mwh": 100.0
+  },
+  "dispatch": {
+    "days": 365,
+    "hours": 8760,
+    "pv_proxy_mwh": 6368.94176953805,
+    "solar_only_net_eur": 311487.6093060898,
+    "perfect_dispatch_net_eur": 414521.79011557915,
+    "perfect_dispatch_uplift_eur": 103034.18080948932,
+    "solar_only_curtailment_mwh": 1664.1662094960411,
+    "perfect_dispatch_curtailment_mwh": 1338.1824618057667,
+    "curtailment_reduction_mwh": 325.98374769027464,
+    "curtailment_reduction_pct": 19.588412853845405,
+    "battery_throughput_mwh": 2559.151059198065,
+    "equivalent_full_cycles": 319.8938823997581,
+    "days_positive_uplift": 363,
+    "median_daily_uplift_eur": 262.45527122090266
+  },
+  "forecast_scenario": {
+    "perfect_recourse_net_eur": 414521.79011557915,
+    "official_forecast_recourse_net_eur": 383722.6177651869,
+    "forecast_value_loss_eur": 30799.17235039225,
+    "official_forecast_imbalance_mwh": 224.54614060368044,
+    "perfect_forecast_imbalance_mwh": -7.910610100997362e-15,
+    "median_daily_forecast_value_loss_eur": 59.69722894084771
+  }
+}
