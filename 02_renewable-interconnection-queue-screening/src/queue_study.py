@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 from pathlib import Path
 import math
 import numpy as np
@@ -102,3 +102,158 @@ def qa_summary(df):
         "missing_prop_date":int(df["prop_date"].isna().sum()),
         "missing_state":int(df["state"].isna().sum()),
         "missing_type_clean":int(df["type_clean"].isna().sum()),
+        "missing_reported_capacity_rows":int((df["reported_capacity_mw"]<=0).sum()),
+        "type_present_but_mw_missing_or_invalid_cells":int(df["missing_type_capacity_count"].sum()),
+        "negative_capacity_cells":int(df["negative_capacity_count"].sum()),
+        "rows_with_negative_capacity":int((df["negative_capacity_count"]>0).sum()),
+        **neg_dates,
+    }
+
+def raw_headline_reconciliation(df):
+    active=df[df.q_status.eq("active")].copy()
+    # Reconcile headlines using the workbook's signed raw MW values because that is
+    # what the report summary is derived from. Analytical screening uses cleaned,
+    # nonnegative plant-capacity fields separately.
+    signed_storage=sum(
+        active[f"mw_{i}"].fillna(0.0).where(active[f"type_{i}"].isin(STORAGE),0.0)
+        for i in (1,2,3)
+    )
+    signed_generation=sum(
+        active[f"mw_{i}"].fillna(0.0).where(~active[f"type_{i}"].isin(STORAGE),0.0)
+        for i in (1,2,3)
+    )
+    return {
+        "raw_active_rows":int(len(active)),
+        "raw_active_generation_gw":float(signed_generation.sum()/1000),
+        "raw_active_storage_gw_reported_only":float(signed_storage.sum()/1000),
+        "clean_active_generation_gw":float(active["reported_generation_mw"].sum()/1000),
+        "clean_active_storage_gw_reported_only":float(active["reported_storage_mw"].sum()/1000),
+        "published_regional_summary_active_projects":8244,
+        "published_generation_gw":1312.0,
+        "published_generation_diff_gw":float(signed_generation.sum()/1000-1312.0),
+        "raw_minus_published_active_rows":int(len(active)-8244),
+        "ercot_raw_active_rows":int((active.region=="ERCOT").sum()),
+        "ercot_published_summary_active_rows":1527,
+    }
+
+def outcome_dataset(df):
+    x=df[
+        df["q_status"].isin(["operational","withdrawn"]) &
+        df["q_year"].between(2000,2020,inclusive="both")
+    ].copy()
+    x["outcome_operational"]=(x.q_status=="operational").astype(int)
+    x["log_capacity"]=np.log1p(x["reported_capacity_mw"].clip(lower=0))
+    return x
+
+NUM=["log_capacity"]
+CAT=["region","type_clean","project_type","service"]
+
+def _model():
+    prep=ColumnTransformer([
+        ("num",Pipeline([("imp",SimpleImputer(strategy="median")),("scale",StandardScaler())]),NUM),
+        ("cat",Pipeline([("imp",SimpleImputer(strategy="most_frequent")),
+                         ("oh",OneHotEncoder(handle_unknown="ignore",min_frequency=10))]),CAT),
+    ])
+    return Pipeline([
+        ("prep",prep),
+        ("model",LogisticRegression(max_iter=2000,C=1.0)),
+    ])
+
+def fit_historical_propensity(df):
+    hist=outcome_dataset(df)
+    train=hist[hist.q_year<=2016].copy()
+    test=hist[hist.q_year.between(2017,2020,inclusive="both")].copy()
+    if train.outcome_operational.nunique()<2 or test.outcome_operational.nunique()<2:
+        raise ValueError("insufficient outcome classes")
+    m=_model(); m.fit(train[NUM+CAT],train["outcome_operational"])
+    pred=m.predict_proba(test[NUM+CAT])[:,1]
+    auc=float(roc_auc_score(test.outcome_operational,pred))
+    brier=float(brier_score_loss(test.outcome_operational,pred))
+    base=float(test.outcome_operational.mean())
+    base_brier=float(brier_score_loss(test.outcome_operational,np.full(len(test),base)))
+    final=_model(); final.fit(hist[NUM+CAT],hist["outcome_operational"])
+    metrics={
+        "train_rows":int(len(train)),"test_rows":int(len(test)),
+        "train_year_max":2016,"test_year_min":2017,"test_year_max":2020,
+        "test_operational_rate":base,
+        "roc_auc":auc,"brier_score":brier,"constant_rate_brier":base_brier,
+        "note":"Known-outcome cohorts only; not a build-probability estimate because of censoring/selection and process changes.",
+    }
+    return final,metrics
+
+def region_queue_pressure(df):
+    clean=df[df.clean_energy_candidate].copy()
+    a=clean[clean.q_status.eq("active")].groupby("region").reported_capacity_mw.sum()
+    o=clean[clean.q_status.eq("operational")].groupby("region").reported_capacity_mw.sum()
+    z=pd.DataFrame({"active_mw":a,"operational_mw":o}).fillna(0)
+    z["pressure_ratio"]=z.active_mw/z.operational_mw.replace(0,np.nan)
+    # Lower pressure = higher screening score. Rank avoids a single extreme ratio dominating.
+    z["pressure_score"]=1-z["pressure_ratio"].rank(pct=True,method="average")
+    z["pressure_score"]=z["pressure_score"].fillna(0)
+    return z.reset_index()
+
+def schedule_score(prop_date):
+    if pd.isna(prop_date):
+        return 0.25
+    years=(prop_date-SNAPSHOT).days/365.25
+    if 0 <= years <= 5:
+        return 1.0
+    if years < 0:
+        return float(max(0.0,math.exp(years/2.0)))
+    return float(max(0.0,math.exp(-(years-5)/3.0)))
+
+def data_quality_score(row):
+    checks=[
+        pd.notna(row.q_date),pd.notna(row.prop_date),pd.notna(row.state),
+        row.reported_capacity_mw>0,row.missing_type_capacity_count==0,
+    ]
+    return sum(checks)/len(checks)
+
+def score_active_clean_projects(df,model=None,weights=None):
+    if weights is None:
+        weights={"phase":0.35,"capacity":0.20,"schedule":0.20,"pressure":0.15,"data_quality":0.10}
+    if abs(sum(weights.values())-1)>1e-9:
+        raise ValueError("weights must sum to 1")
+    x=df[df.q_status.eq("active") & df.clean_energy_candidate].copy()
+    x["log_capacity"]=np.log1p(x.reported_capacity_mw.clip(lower=0))
+    cap99=float(x["log_capacity"].quantile(.99))
+    x["capacity_score"]=(x["log_capacity"]/cap99).clip(0,1) if cap99>0 else 0.0
+    x["phase_score"]=x.IA_phase_clean.map(PHASE_SCORE).fillna(0.15)
+    x["schedule_score"]=x.prop_date.apply(schedule_score)
+    rp=region_queue_pressure(df)[["region","pressure_score","pressure_ratio"]]
+    x=x.merge(rp,on="region",how="left")
+    x["pressure_score"]=x.pressure_score.fillna(0)
+    x["data_quality_score"]=x.apply(data_quality_score,axis=1)
+    x["priority_score"]=(
+        weights["phase"]*x.phase_score+
+        weights["capacity"]*x.capacity_score+
+        weights["schedule"]*x.schedule_score+
+        weights["pressure"]*x.pressure_score+
+        weights["data_quality"]*x.data_quality_score
+    )
+    x=x.sort_values(["priority_score","reported_capacity_mw"],ascending=False).reset_index(drop=True)
+    x["priority_rank"]=np.arange(1,len(x)+1)
+    return x
+
+def weight_robustness(scored,n_draws=5000,seed=20260829):
+    rng=np.random.default_rng(seed)
+    comps=scored[["phase_score","capacity_score","schedule_score","pressure_score","data_quality_score"]].to_numpy(float)
+    w=rng.dirichlet(np.ones(5),size=n_draws)
+    top_n=max(1,int(math.ceil(len(scored)*0.10)))
+    counts=np.zeros(len(scored),int)
+    for wi in w:
+        s=comps@wi
+        idx=np.argpartition(s,-top_n)[-top_n:]
+        counts[idx]+=1
+    out=scored[["uid","q_id","entity","region","state","type_clean","reported_capacity_mw",
+                "priority_score","priority_rank","data_quality_score"]].copy()
+    out["top_decile_frequency"]=counts/n_draws
+    return out.sort_values("top_decile_frequency",ascending=False)
+
+def state_summary(scored):
+    return scored.groupby("state",dropna=False).agg(
+        active_projects=("uid","size"),
+        reported_capacity_mw=("reported_capacity_mw","sum"),
+        median_priority_score=("priority_score","median"),
+        median_data_quality=("data_quality_score","median"),
+    ).reset_index().sort_values("reported_capacity_mw",ascending=False)
