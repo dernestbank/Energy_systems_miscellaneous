@@ -1,0 +1,53 @@
+{
+  "raw_sha256": "794582D3281C6A305E9615FCFEC3FAE9DC85BE2165216D33760B677E976A08B6",
+  "qa": {
+    "rows": 38201,
+    "unique_uid": 38201,
+    "duplicate_uid_rows": 0,
+    "queue_key_collision_rows": 270,
+    "queue_key_collision_keys": 135,
+    "missing_q_date": 665,
+    "missing_prop_date": 5265,
+    "missing_state": 1235,
+    "missing_type_clean": 0,
+    "missing_reported_capacity_rows": 16,
+    "type_present_but_mw_missing_or_invalid_cells": 4050,
+    "negative_capacity_cells": 16,
+    "rows_with_negative_capacity": 16,
+    "wd_date_before_q_date": 6,
+    "ia_date_before_q_date": 0,
+    "on_date_before_q_date": 50
+  },
+  "headline_reconciliation": {
+    "raw_active_rows": 8513,
+    "raw_active_generation_gw": 1312.0201074214685,
+    "raw_active_storage_gw_reported_only": 552.7496947276098,
+    "clean_active_generation_gw": 1312.2136074214684,
+    "clean_active_storage_gw_reported_only": 552.7496947276098,
+    "published_regional_summary_active_projects": 8244,
+    "published_generation_gw": 1312.0,
+    "published_generation_diff_gw": 0.020107421468537723,
+    "raw_minus_published_active_rows": 269,
+    "ercot_raw_active_rows": 1796,
+    "ercot_published_summary_active_rows": 1527
+  },
+  "historical_propensity_model": {
+    "train_rows": 13094,
+    "test_rows": 6942,
+    "train_year_max": 2016,
+    "test_year_min": 2017,
+    "test_year_max": 2020,
+    "test_operational_rate": 0.1488043791414578,
+    "roc_auc": 0.6159119999567497,
+    "brier_score": 0.14333119962381205,
+    "constant_rate_brier": 0.12666163588978308,
+    "note": "Known-outcome cohorts only; not a build-probability estimate because of censoring/selection and process changes."
+  },
+  "active_clean_energy_rows": 7598,
+  "active_clean_energy_reported_gw": 1558.0868891500481,
+  "active_clean_energy_missing_capacity_rows": 4,
+  "median_queue_age_years": 3.249828884325804,
+  "median_priority_score": 0.6952923693202714,
+  "top_decile_count": 760,
+  "robust_top_decile_frequency_ge_80pct": 201
+}

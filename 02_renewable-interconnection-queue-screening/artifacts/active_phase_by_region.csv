@@ -1,0 +1,55 @@
+region,IA_phase_clean,projects,reported_mw
+CAISO,Feasibility Study,1,50.0
+CAISO,IA Executed,233,96883.425806
+CAISO,IA Pending,1,400.0
+CAISO,In Progress (unknown study),6,2477.5
+CAISO,Not Started,105,51521.2199958
+CAISO,System Impact Study,78,35891.714971
+ERCOT,Facility Study,1133,250956.13
+ERCOT,IA Executed,547,110994.52
+ERCOT,In Progress (unknown study),10,97.11
+ISO-NE,Facility Study,3,1332.0
+ISO-NE,Feasibility Study,3,730.0
+ISO-NE,IA Executed,43,8533.981978774065
+ISO-NE,In Progress (unknown study),18,3482.599998474121
+ISO-NE,,3,470.0
+MISO,Cluster Study,481,86819.7
+MISO,Construction,117,18040.95
+MISO,Feasibility Study,1,258.4
+MISO,IA Executed,169,24159.6
+MISO,IA Pending,127,24300.12
+MISO,In Progress (unknown study),237,48567.25
+MISO,System Impact Study,1,205.9
+MISO,,360,71258.17
+NYISO,Facility Study,59,3878.2
+NYISO,System Impact Study,42,7630.3
+NYISO,,89,15610.7
+PJM,Feasibility Study,503,56429.0384
+PJM,IA Executed,326,30810.04
+PJM,IA Pending,8,2953.0
+PJM,System Impact Study,239,25982.541
+SPP,Facility Study,117,21804.202
+SPP,IA Executed,198,34012.63
+SPP,IA Pending,25,4053.59
+SPP,In Progress (unknown study),31,5425.42
+SPP,System Impact Study,214,47583.297
+Southeast,Cluster Study,140,12408.715
+Southeast,Construction,52,3839.9370000000004
+Southeast,Facility Study,165,19166.8
+Southeast,Feasibility Study,3,224.70000000000002
+Southeast,IA Executed,144,18976.37
+Southeast,IA Pending,8,1083.9
+Southeast,In Progress (unknown study),60,7507.8
+Southeast,System Impact Study,91,8284.6
+Southeast,,13,1497.8
+West,Cluster Study,155,40626.05
+West,Construction,12,2825.0
+West,Facility Study,118,32734.65
+West,Feasibility Study,5,341.9
+West,IA Executed,317,54679.804
+West,IA Pending,10,3084.0
+West,In Progress (unknown study),545,200843.05
+West,Not Started,1,125.0
+West,Suspended,5,917.55
+West,System Impact Study,45,6938.48
+West,,181,48377.532

@@ -1,0 +1,31 @@
+{
+  "raw_workbook_bytes": 15571236,
+  "raw_sha256": "794582d3281c6a305e9615fcfec3fae9dc85be2165216d33760b677e976a08b6",
+  "rows_total": 38201,
+  "source_rows_with_negative_component_capacity": 16,
+  "active_projects": 8513,
+  "active_total_component_capacity_gw": 1864.769802149078,
+  "active_generation_gw": 1312.0201074214683,
+  "active_storage_gw": 552.7496947276098,
+  "published_active_projects_approx": 8200,
+  "published_generation_gw": 1312,
+  "published_storage_gw_approx": 749,
+  "active_clean_screening_candidates": 7620,
+  "regions": 9,
+  "states": 49,
+  "median_active_queue_age_years": 2.9842573579739904,
+  "historical_2000_2020_capacity_outcomes": {
+    "cohort_capacity_gw": 3590.870200780223,
+    "operational_pct": 12.827877177436196,
+    "withdrawn_pct": 75.2107625649669,
+    "active_pct": 10.652016494912736,
+    "suspended_pct": 1.3060019543399333
+  },
+  "score_definition": {
+    "maturity": 0.4,
+    "capacity_log_scaled_to_1000MW": 0.2,
+    "proposed_online_timing": 0.2,
+    "queue_age_band": 0.1,
+    "data_completeness": 0.1
+  }
+}

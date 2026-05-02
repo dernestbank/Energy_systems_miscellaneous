@@ -1,0 +1,212 @@
+EEEEEEE.E                                                                [100%]
+=================================== ERRORS ====================================
+_________________ ERROR at setup of test_raw_schema_and_rows __________________
+
+    @pytest.fixture(scope="session")
+    def data():
+>       return add_capacity_fields(load_raw())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_queue_study.py:17: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+df =                q_id     q_status  ... prop_year               uid
+0      not assigned    withdrawn  ...       NaN  APS...  2028.0        CAISO|2299
+38200            94    withdrawn  ...    2025.0            TEP|94
+
+[38201 rows x 31 columns]
+
+    def add_capacity_fields(df):
+        x=df.copy()
+        for i in (1,2,3):
+            mw=x[f"mw_{i}"].fillna(0.0)
+            if (mw<0).any():
+>               raise ValueError("negative MW found")
+E               ValueError: negative MW found
+
+src\queue_study.py:55: ValueError
+_________________ ERROR at setup of test_capacity_nonnegative _________________
+
+    @pytest.fixture(scope="session")
+    def data():
+>       return add_capacity_fields(load_raw())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_queue_study.py:17: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+df =                q_id     q_status  ... prop_year               uid
+0      not assigned    withdrawn  ...       NaN  APS...  2028.0        CAISO|2299
+38200            94    withdrawn  ...    2025.0            TEP|94
+
+[38201 rows x 31 columns]
+
+    def add_capacity_fields(df):
+        x=df.copy()
+        for i in (1,2,3):
+            mw=x[f"mw_{i}"].fillna(0.0)
+            if (mw<0).any():
+>               raise ValueError("negative MW found")
+E               ValueError: negative MW found
+
+src\queue_study.py:55: ValueError
+____________ ERROR at setup of test_generation_headline_reconciles ____________
+
+    @pytest.fixture(scope="session")
+    def data():
+>       return add_capacity_fields(load_raw())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_queue_study.py:17: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+df =                q_id     q_status  ... prop_year               uid
+0      not assigned    withdrawn  ...       NaN  APS...  2028.0        CAISO|2299
+38200            94    withdrawn  ...    2025.0            TEP|94
+
+[38201 rows x 31 columns]
+
+    def add_capacity_fields(df):
+        x=df.copy()
+        for i in (1,2,3):
+            mw=x[f"mw_{i}"].fillna(0.0)
+            if (mw<0).any():
+>               raise ValueError("negative MW found")
+E               ValueError: negative MW found
+
+src\queue_study.py:55: ValueError
+________________ ERROR at setup of test_storage_gap_is_visible ________________
+
+    @pytest.fixture(scope="session")
+    def data():
+>       return add_capacity_fields(load_raw())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_queue_study.py:17: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+df =                q_id     q_status  ... prop_year               uid
+0      not assigned    withdrawn  ...       NaN  APS...  2028.0        CAISO|2299
+38200            94    withdrawn  ...    2025.0            TEP|94
+
+[38201 rows x 31 columns]
+
+    def add_capacity_fields(df):
+        x=df.copy()
+        for i in (1,2,3):
+            mw=x[f"mw_{i}"].fillna(0.0)
+            if (mw<0).any():
+>               raise ValueError("negative MW found")
+E               ValueError: negative MW found
+
+src\queue_study.py:55: ValueError
+______________ ERROR at setup of test_outcome_model_time_holdout ______________
+
+    @pytest.fixture(scope="session")
+    def data():
+>       return add_capacity_fields(load_raw())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_queue_study.py:17: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+df =                q_id     q_status  ... prop_year               uid
+0      not assigned    withdrawn  ...       NaN  APS...  2028.0        CAISO|2299
+38200            94    withdrawn  ...    2025.0            TEP|94
+
+[38201 rows x 31 columns]
+
+    def add_capacity_fields(df):
+        x=df.copy()
+        for i in (1,2,3):
+            mw=x[f"mw_{i}"].fillna(0.0)
+            if (mw<0).any():
+>               raise ValueError("negative MW found")
+E               ValueError: negative MW found
+
+src\queue_study.py:55: ValueError
+____________ ERROR at setup of test_active_score_bounds_and_order _____________
+
+    @pytest.fixture(scope="session")
+    def data():
+>       return add_capacity_fields(load_raw())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_queue_study.py:17: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+df =                q_id     q_status  ... prop_year               uid
+0      not assigned    withdrawn  ...       NaN  APS...  2028.0        CAISO|2299
+38200            94    withdrawn  ...    2025.0            TEP|94
+
+[38201 rows x 31 columns]
+
+    def add_capacity_fields(df):
+        x=df.copy()
+        for i in (1,2,3):
+            mw=x[f"mw_{i}"].fillna(0.0)
+            if (mw<0).any():
+>               raise ValueError("negative MW found")
+E               ValueError: negative MW found
+
+src\queue_study.py:55: ValueError
+_______________ ERROR at setup of test_weight_robustness_bounds _______________
+
+    @pytest.fixture(scope="session")
+    def data():
+>       return add_capacity_fields(load_raw())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_queue_study.py:17: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+df =                q_id     q_status  ... prop_year               uid
+0      not assigned    withdrawn  ...       NaN  APS...  2028.0        CAISO|2299
+38200            94    withdrawn  ...    2025.0            TEP|94
+
+[38201 rows x 31 columns]
+
+    def add_capacity_fields(df):
+        x=df.copy()
+        for i in (1,2,3):
+            mw=x[f"mw_{i}"].fillna(0.0)
+            if (mw<0).any():
+>               raise ValueError("negative MW found")
+E               ValueError: negative MW found
+
+src\queue_study.py:55: ValueError
+_________________ ERROR at setup of test_bad_weights_rejected _________________
+
+    @pytest.fixture(scope="session")
+    def data():
+>       return add_capacity_fields(load_raw())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_queue_study.py:17: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+df =                q_id     q_status  ... prop_year               uid
+0      not assigned    withdrawn  ...       NaN  APS...  2028.0        CAISO|2299
+38200            94    withdrawn  ...    2025.0            TEP|94
+
+[38201 rows x 31 columns]
+
+    def add_capacity_fields(df):
+        x=df.copy()
+        for i in (1,2,3):
+            mw=x[f"mw_{i}"].fillna(0.0)
+            if (mw<0).any():
+>               raise ValueError("negative MW found")
+E               ValueError: negative MW found
+
+src\queue_study.py:55: ValueError
+=========================== short test summary info ===========================
+ERROR tests/test_queue_study.py::test_raw_schema_and_rows - ValueError: negat...
+ERROR tests/test_queue_study.py::test_capacity_nonnegative - ValueError: nega...
+ERROR tests/test_queue_study.py::test_generation_headline_reconciles - ValueE...
+ERROR tests/test_queue_study.py::test_storage_gap_is_visible - ValueError: ne...
+ERROR tests/test_queue_study.py::test_outcome_model_time_holdout - ValueError...
+ERROR tests/test_queue_study.py::test_active_score_bounds_and_order - ValueEr...
+ERROR tests/test_queue_study.py::test_weight_robustness_bounds - ValueError: ...
+ERROR tests/test_queue_study.py::test_bad_weights_rejected - ValueError: nega...
+1 passed, 8 errors in 25.01s
