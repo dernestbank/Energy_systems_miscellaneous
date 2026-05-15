@@ -1,0 +1,112 @@
+{
+  "input_label": "SYNTHETIC WEATHER/LOAD SENSITIVITY",
+  "description": "Three deterministic synthetic 8760-hour profile realizations; same outage random-number seed used within each scenario for paired resource comparison.",
+  "validation_all_resource_cases_nonworsening_eue": true,
+  "scenarios": {
+    "Synthetic Year 1": {
+      "profile_seed": 42,
+      "mean_load_mw": 999.8452597126244,
+      "peak_load_mw": 1277.4535440600698,
+      "mean_solar_cf": 0.24686200866356742,
+      "mean_wind_cf": 0.3799270943539046,
+      "trials": 300,
+      "outage_seed": 101,
+      "cases": {
+        "firm_only": {
+          "lole_days_per_year": 14.08,
+          "eue_mwh_per_year": 656.4544153539613,
+          "lole_se": 0.21248857271392788,
+          "eue_se": 13.906023978325532
+        },
+        "plus_300mw_solar": {
+          "lole_days_per_year": 8.466666666666667,
+          "eue_mwh_per_year": 391.3089740475353,
+          "lole_se": 0.16763376052065124,
+          "eue_se": 11.113167840932542
+        },
+        "plus_300mw_wind": {
+          "lole_days_per_year": 1.56,
+          "eue_mwh_per_year": 62.79606944142487,
+          "lole_se": 0.07160526004731566,
+          "eue_se": 4.04937303228487
+        },
+        "plus_300mw_solar_300mw_wind": {
+          "lole_days_per_year": 0.9533333333333334,
+          "eue_mwh_per_year": 37.9714511327689,
+          "lole_se": 0.05718661063156153,
+          "eue_se": 3.0071023513727866
+        }
+      }
+    },
+    "Synthetic Year 2": {
+      "profile_seed": 84,
+      "mean_load_mw": 1000.2803029084008,
+      "peak_load_mw": 1303.1190219670889,
+      "mean_solar_cf": 0.24686200866356742,
+      "mean_wind_cf": 0.38018188381154056,
+      "trials": 300,
+      "outage_seed": 101,
+      "cases": {
+        "firm_only": {
+          "lole_days_per_year": 14.153333333333334,
+          "eue_mwh_per_year": 661.2288029411028,
+          "lole_se": 0.21261619989507471,
+          "eue_se": 14.222250977126258
+        },
+        "plus_300mw_solar": {
+          "lole_days_per_year": 8.913333333333334,
+          "eue_mwh_per_year": 403.9988679165234,
+          "lole_se": 0.16899422676762604,
+          "eue_se": 11.232519262609143
+        },
+        "plus_300mw_wind": {
+          "lole_days_per_year": 1.61,
+          "eue_mwh_per_year": 68.04595750350936,
+          "lole_se": 0.07279803616251804,
+          "eue_se": 4.521947905756014
+        },
+        "plus_300mw_solar_300mw_wind": {
+          "lole_days_per_year": 0.9833333333333333,
+          "eue_mwh_per_year": 40.55466032548895,
+          "lole_se": 0.05830346424332094,
+          "eue_se": 3.348579280823237
+        }
+      }
+    },
+    "Synthetic Year 3": {
+      "profile_seed": 126,
+      "mean_load_mw": 999.6971045784,
+      "peak_load_mw": 1285.146774312495,
+      "mean_solar_cf": 0.24686200866356742,
+      "mean_wind_cf": 0.3805169915198633,
+      "trials": 300,
+      "outage_seed": 101,
+      "cases": {
+        "firm_only": {
+          "lole_days_per_year": 14.006666666666666,
+          "eue_mwh_per_year": 658.7570196190892,
+          "lole_se": 0.2235815356516616,
+          "eue_se": 14.14578656398374
+        },
+        "plus_300mw_solar": {
+          "lole_days_per_year": 8.76,
+          "eue_mwh_per_year": 403.42450012500717,
+          "lole_se": 0.17889540923971667,
+          "eue_se": 11.326328687448967
+        },
+        "plus_300mw_wind": {
+          "lole_days_per_year": 1.6233333333333333,
+          "eue_mwh_per_year": 67.55645040667692,
+          "lole_se": 0.07272653583965051,
+          "eue_se": 4.2186414234725556
+        },
+        "plus_300mw_solar_300mw_wind": {
+          "lole_days_per_year": 1.03,
+          "eue_mwh_per_year": 40.708615016607,
+          "lole_se": 0.054734588144548964,
+          "eue_se": 3.1000636377779727
+        }
+      }
+    }
+  }
+}

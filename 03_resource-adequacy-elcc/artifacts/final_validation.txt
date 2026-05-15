@@ -1,0 +1,9 @@
+PYTEST_EXIT_CODE=0
+........                                                                 [100%]
+8 passed in 1.04s
+ANALYTICAL_ASSERTS_PASS=True
+SAMPLED_CAPACITY_GATE_PASS=True
+COMPARISON_ARTIFACT_PASS=True
+PROFILE_SENSITIVITY_PASS=True
+SVG_PARSE_PASS=True
+FINAL_VALIDATION_SUCCESS=True

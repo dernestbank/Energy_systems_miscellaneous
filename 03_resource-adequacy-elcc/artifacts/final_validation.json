@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "pytest_exit_code": 0,
+  "pytest_output": "........                                                                 [100%]\n8 passed in 1.04s",
+  "analytical_capacity_moments": {
+    "mean_available_mw": 1413.75,
+    "std_available_mw": 63.89688959566029
+  },
+  "analytical_asserts_pass": true,
+  "sampled_capacity_gate_pass": true,
+  "comparison_rows": 4,
+  "comparison_artifact_pass": true,
+  "profile_sensitivity_pass": true,
+  "svg_parse_pass": true
+}

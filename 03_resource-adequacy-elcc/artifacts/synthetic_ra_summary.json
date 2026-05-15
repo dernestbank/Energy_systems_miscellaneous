@@ -1,0 +1,95 @@
+{
+  "input_label": "SYNTHETIC METHOD-DEVELOPMENT CASE",
+  "fleet": {
+    "unit_capacities_mw": [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      100,
+      150,
+      150,
+      150
+    ],
+    "forced_outage_rates": [
+      0.025,
+      0.025,
+      0.025,
+      0.025,
+      0.025,
+      0.025,
+      0.025,
+      0.025,
+      0.025,
+      0.025,
+      0.025,
+      0.025,
+      0.025
+    ]
+  },
+  "firm_only": {
+    "lole_days_per_year": 14.223,
+    "eue_mwh_per_year": 674.0105590606898,
+    "lole_se": 0.11307544851583413,
+    "eue_se": 7.71693210695927
+  },
+  "plus_300mw_solar": {
+    "lole_days_per_year": 8.585,
+    "eue_mwh_per_year": 401.2837102043574,
+    "lole_se": 0.09042650027481962,
+    "eue_se": 5.971051358860965
+  },
+  "plus_300mw_wind": {
+    "lole_days_per_year": 1.65,
+    "eue_mwh_per_year": 71.24495914199642,
+    "lole_se": 0.040879960508434586,
+    "eue_se": 2.484646427486541
+  },
+  "plus_300mw_solar_300mw_wind": {
+    "lole_days_per_year": 1.004,
+    "eue_mwh_per_year": 42.18057796378549,
+    "lole_se": 0.03254294152413151,
+    "eue_se": 1.9150130734246322
+  },
+  "solar_elcc": {
+    "elcc_mw": 24.31640625,
+    "base_eue_mwh_per_year": 674.0105590606898,
+    "tolerance_mw": 1
+  },
+  "wind_elcc": {
+    "elcc_mw": 99.90234375,
+    "base_eue_mwh_per_year": 674.0105590606898,
+    "tolerance_mw": 1
+  },
+  "convergence": {
+    "100": {
+      "lole_days_per_year": 13.98,
+      "eue_mwh_per_year": 641.7582795258687,
+      "lole_se": 0.3573132061269598,
+      "eue_se": 22.425069869692
+    },
+    "250": {
+      "lole_days_per_year": 13.984,
+      "eue_mwh_per_year": 649.4674775129156,
+      "lole_se": 0.21509075323805543,
+      "eue_se": 15.06281494419519
+    },
+    "500": {
+      "lole_days_per_year": 13.998,
+      "eue_mwh_per_year": 653.5048093458157,
+      "lole_se": 0.15047017827163692,
+      "eue_se": 10.364547984563147
+    },
+    "1000": {
+      "lole_days_per_year": 14.09,
+      "eue_mwh_per_year": 658.6881200762584,
+      "lole_se": 0.11003639401583465,
+      "eue_se": 7.374305351314935
+    }
+  }
+}

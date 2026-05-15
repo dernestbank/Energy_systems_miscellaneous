@@ -1,0 +1,112 @@
+{
+  "input_label": "SYNTHETIC METHOD-DEVELOPMENT CASE",
+  "validation_gates": {
+    "capacity_mean_abs_tolerance_mw": 0.5,
+    "capacity_std_abs_tolerance_mw": 0.5
+  },
+  "capacity_moment_reconciliation": {
+    "samples": 500000,
+    "mean_available_mw": 1413.8105,
+    "std_available_mw": 63.864505711308375,
+    "analytical_mean_available_mw": 1413.75,
+    "analytical_std_available_mw": 63.89688959566029,
+    "mean_abs_error_mw": 0.060500000000047294,
+    "std_abs_error_mw": 0.032383884351915526,
+    "mean_gate_pass": true,
+    "std_gate_pass": true
+  },
+  "multi_seed_reliability": {
+    "trials_per_seed": 500,
+    "seeds": [
+      11,
+      19,
+      23,
+      31,
+      47
+    ],
+    "runs": [
+      {
+        "seed": 11,
+        "lole_days_per_year": 14.314,
+        "eue_mwh_per_year": 668.9450734548134,
+        "lole_se": 0.1665120431711835,
+        "eue_se": 11.151172164223123
+      },
+      {
+        "seed": 19,
+        "lole_days_per_year": 13.998,
+        "eue_mwh_per_year": 653.5048093458157,
+        "lole_se": 0.15047017827163692,
+        "eue_se": 10.364547984563147
+      },
+      {
+        "seed": 23,
+        "lole_days_per_year": 14.02,
+        "eue_mwh_per_year": 666.5318780172626,
+        "lole_se": 0.14951893466597233,
+        "eue_se": 10.18124569308075
+      },
+      {
+        "seed": 31,
+        "lole_days_per_year": 14.102,
+        "eue_mwh_per_year": 659.2896414905796,
+        "lole_se": 0.1553043169449048,
+        "eue_se": 10.262456171341473
+      },
+      {
+        "seed": 47,
+        "lole_days_per_year": 14.244,
+        "eue_mwh_per_year": 661.602813324913,
+        "lole_se": 0.16160805154647864,
+        "eue_se": 11.421317755291138
+      }
+    ],
+    "lole_days_per_year": {
+      "mean": 14.1356,
+      "std_across_seeds": 0.13874725222504428,
+      "min": 13.998,
+      "max": 14.314,
+      "cv": 0.009815448387407982
+    },
+    "eue_mwh_per_year": {
+      "mean": 661.9748431266768,
+      "std_across_seeds": 6.091815494376831,
+      "min": 653.5048093458157,
+      "max": 668.9450734548134,
+      "cv": 0.009202487915709342
+    }
+  },
+  "multi_seed_elcc": {
+    "runs": [
+      {
+        "seed": 11,
+        "solar_elcc_mw": 24.31640625,
+        "wind_elcc_mw": 99.90234375
+      },
+      {
+        "seed": 23,
+        "solar_elcc_mw": 23.73046875,
+        "wind_elcc_mw": 100.48828125
+      },
+      {
+        "seed": 47,
+        "solar_elcc_mw": 23.14453125,
+        "wind_elcc_mw": 99.90234375
+      }
+    ],
+    "solar_elcc_mw": {
+      "mean": 23.73046875,
+      "std_across_seeds": 0.5859375,
+      "min": 23.14453125,
+      "max": 24.31640625,
+      "cv": 0.024691358024691357
+    },
+    "wind_elcc_mw": {
+      "mean": 100.09765625,
+      "std_across_seeds": 0.33829117335329634,
+      "min": 99.90234375,
+      "max": 100.48828125,
+      "cv": 0.003379611331841712
+    }
+  }
+}
