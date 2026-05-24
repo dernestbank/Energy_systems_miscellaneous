@@ -1,0 +1,189 @@
+{
+  "success": true,
+  "engine_version": "DSS C-API Library version 0.14.5 revision 87d85c2622c8281b92255335bc7c09b11191b21d based on OpenDSS SVN 3723 [FPC 3.2.2] (64-bit build) MVMULT INCREMENTAL_Y CONTEXT_API PM 20240329033747; License Status: Open \nDSS-Python version: 0.15.7\nOpenDSSDirect.py version: 0.9.4",
+  "master_file": "D:\\obsidian_notes\\Course-notes\\_Projects\\02_Energy_Systems\\04_der-hosting-capacity\\data\\raw\\electricdss-tst\\Version8\\Distrib\\IEEETestCases\\13Bus\\IEEE13Nodeckt.dss",
+  "bus_count": 16,
+  "element_count": 38,
+  "min_bus_voltage_pu": 0.9608427430890604,
+  "max_bus_voltage_pu": 1.0560497125472674,
+  "min_voltage_bus": {
+    "bus": "611",
+    "min_pu": 0.9608427430890604,
+    "max_pu": 0.9608427430890604
+  },
+  "max_voltage_bus": {
+    "bus": "rg60",
+    "min_pu": 1.0373856728421322,
+    "max_pu": 1.0560497125472674
+  },
+  "max_line_loading": {
+    "line": "650632",
+    "norm_amps": 400.0,
+    "max_current_a": 591.7420974113239,
+    "loading_pct": 147.93552435283098
+  },
+  "total_power_kw_kvar": [
+    -3567.0537784187272,
+    -1736.4395103613474
+  ],
+  "losses_w_var": [
+    112391.7090551033,
+    327860.85643111396
+  ],
+  "bus_voltages": [
+    {
+      "bus": "sourcebus",
+      "min_pu": 0.9999501164858747,
+      "max_pu": 0.9999938116237735
+    },
+    {
+      "bus": "650",
+      "min_pu": 0.9999107900848003,
+      "max_pu": 0.9999708403978933
+    },
+    {
+      "bus": "rg60",
+      "min_pu": 1.0373856728421322,
+      "max_pu": 1.0560497125472674
+    },
+    {
+      "bus": "633",
+      "min_pu": 1.0015474201772359,
+      "max_pu": 1.0270166404514547
+    },
+    {
+      "bus": "634",
+      "min_pu": 0.9824560511584238,
+      "max_pu": 1.008418658340875
+    },
+    {
+      "bus": "671",
+      "min_pu": 0.9648886651611235,
+      "max_pu": 1.040275010051037
+    },
+    {
+      "bus": "645",
+      "min_pu": 1.002280778519711,
+      "max_pu": 1.0197286174291875
+    },
+    {
+      "bus": "646",
+      "min_pu": 1.000246569315779,
+      "max_pu": 1.0180126704388597
+    },
+    {
+      "bus": "692",
+      "min_pu": 0.9648886577142536,
+      "max_pu": 1.040275008912322
+    },
+    {
+      "bus": "675",
+      "min_pu": 0.9629549205805041,
+      "max_pu": 1.0426313498623851
+    },
+    {
+      "bus": "611",
+      "min_pu": 0.9608427430890604,
+      "max_pu": 0.9608427430890604
+    },
+    {
+      "bus": "652",
+      "min_pu": 0.9753338819618049,
+      "max_pu": 0.9753338819618049
+    },
+    {
+      "bus": "670",
+      "min_pu": 0.9897520399362211,
+      "max_pu": 1.0318698051708861
+    },
+    {
+      "bus": "632",
+      "min_pu": 1.0041949929805105,
+      "max_pu": 1.0289441547021787
+    },
+    {
+      "bus": "680",
+      "min_pu": 0.9648886789498756,
+      "max_pu": 1.0402750248922992
+    },
+    {
+      "bus": "684",
+      "min_pu": 0.9628586538159726,
+      "max_pu": 0.980873472633633
+    }
+  ],
+  "line_loadings": [
+    {
+      "line": "650632",
+      "norm_amps": 400.0,
+      "max_current_a": 591.7420974113239,
+      "loading_pct": 147.93552435283098
+    },
+    {
+      "line": "632670",
+      "norm_amps": 400.0,
+      "max_current_a": 481.8904069118832,
+      "loading_pct": 120.4726017279708
+    },
+    {
+      "line": "670671",
+      "norm_amps": 400.0,
+      "max_current_a": 473.76971394677213,
+      "loading_pct": 118.44242848669302
+    },
+    {
+      "line": "671680",
+      "norm_amps": 400.0,
+      "max_current_a": 0.0005975150099705518,
+      "loading_pct": 0.00014937875249263795
+    },
+    {
+      "line": "632633",
+      "norm_amps": 400.0,
+      "max_current_a": 81.89377999326902,
+      "loading_pct": 20.473444998317255
+    },
+    {
+      "line": "632645",
+      "norm_amps": 400.0,
+      "max_current_a": 143.3094808531779,
+      "loading_pct": 35.82737021329447
+    },
+    {
+      "line": "645646",
+      "norm_amps": 400.0,
+      "max_current_a": 64.37727860799203,
+      "loading_pct": 16.094319651998006
+    },
+    {
+      "line": "692675",
+      "norm_amps": 400.0,
+      "max_current_a": 206.84179319163667,
+      "loading_pct": 51.71044829790917
+    },
+    {
+      "line": "671684",
+      "norm_amps": 400.0,
+      "max_current_a": 71.1526009617327,
+      "loading_pct": 17.788150240433175
+    },
+    {
+      "line": "684611",
+      "norm_amps": 400.0,
+      "max_current_a": 71.15260096173553,
+      "loading_pct": 17.788150240433882
+    },
+    {
+      "line": "684652",
+      "norm_amps": 400.0,
+      "max_current_a": 62.71471548215103,
+      "loading_pct": 15.678678870537759
+    },
+    {
+      "line": "671692",
+      "norm_amps": 400.0,
+      "max_current_a": 230.93315685976935,
+      "loading_pct": 57.733289214942346
+    }
+  ]
+}

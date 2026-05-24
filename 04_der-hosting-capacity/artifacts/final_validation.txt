@@ -1,0 +1,16 @@
+UNITTEST_EXIT_CODE=0
+test_500kw_pv_raises_bus_675_voltage (__main__.HostingCapacityTests.test_500kw_pv_raises_bus_675_voltage) ... ok
+test_absorbing_vars_increase_hosting (__main__.HostingCapacityTests.test_absorbing_vars_increase_hosting) ... ok
+test_ev_load_increases_source_delivery (__main__.HostingCapacityTests.test_ev_load_increases_source_delivery) ... ok
+test_reference_feeder_converges_and_downstream_voltage_is_in_band (__main__.HostingCapacityTests.test_reference_feeder_converges_and_downstream_voltage_is_in_band) ... ok
+test_storage_charge_and_discharge_have_opposite_source_power_effects (__main__.HostingCapacityTests.test_storage_charge_and_discharge_have_opposite_source_power_effects) ... ok
+test_unity_pf_hosting_threshold_reproduces (__main__.HostingCapacityTests.test_unity_pf_hosting_threshold_reproduces) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.747s
+
+OK
+
+THRESHOLDS_PASS=True
+SVG_PARSE_PASS=True
+FINAL_VALIDATION_SUCCESS=True

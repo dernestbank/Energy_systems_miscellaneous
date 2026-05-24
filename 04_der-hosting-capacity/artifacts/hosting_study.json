@@ -1,0 +1,2785 @@
+{
+  "input_label": "PUBLIC IEEE 13-NODE FEEDER + SYNTHETIC DER SCENARIOS",
+  "cases": {
+    "unity_pf": {
+      "baseline": {
+        "converged": true,
+        "voltage_pass": true,
+        "thermal_pass": true,
+        "overall_pass": true,
+        "downstream_min_pu": 0.9608427430890604,
+        "downstream_max_pu": 1.0426313498623851,
+        "min_voltage_bus": "611",
+        "max_voltage_bus": "675",
+        "total_power_kw_kvar": [
+          -3567.0537784187272,
+          -1736.4395103613474
+        ],
+        "thermal": [
+          {
+            "element": "Line.650632",
+            "loading_pct": 147.93552435283098,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.632670",
+            "loading_pct": 120.4726017279708,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.670671",
+            "loading_pct": 118.44242848669302,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.671680",
+            "loading_pct": 0.00014937875249263795,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.632633",
+            "loading_pct": 20.473444998317255,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.632645",
+            "loading_pct": 35.82737021329447,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.645646",
+            "loading_pct": 16.094319651998006,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.692675",
+            "loading_pct": 51.71044829790917,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.671684",
+            "loading_pct": 17.788150240433175,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.684611",
+            "loading_pct": 17.788150240433882,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.684652",
+            "loading_pct": 15.678678870537759,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.671692",
+            "loading_pct": 57.733289214942346,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Transformer.sub",
+            "loading_pct": 79.34505613159386,
+            "rating_basis": "kVA"
+          },
+          {
+            "element": "Transformer.reg1",
+            "loading_pct": 85.65844896143444,
+            "rating_basis": "kVA"
+          },
+          {
+            "element": "Transformer.reg2",
+            "loading_pct": 62.672993802597865,
+            "rating_basis": "kVA"
+          },
+          {
+            "element": "Transformer.reg3",
+            "loading_pct": 90.10042189598656,
+            "rating_basis": "kVA"
+          },
+          {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.9019664299532,
+            "rating_basis": "kVA"
+          }
+        ],
+        "limiting_thermal": null
+      },
+      "rows": [
+        {
+          "pv_kw": 0,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9608427430890604,
+          "downstream_max_pu": 1.0426313498623851,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Line.650632",
+            "loading_pct": 147.93552435283098,
+            "rating_basis": "NormAmps",
+            "baseline_loading_pct": 147.93552435283098,
+            "allowed_loading_pct": 148.93552435283098
+          }
+        },
+        {
+          "pv_kw": 50,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9615665713151226,
+          "downstream_max_pu": 1.042887020906454,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.90195222631931,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 100,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9622851821067955,
+          "downstream_max_pu": 1.0431421184964604,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.9019673228231,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 150,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9629988962737991,
+          "downstream_max_pu": 1.0433965966113083,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.90194792661937,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 200,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9637077319620505,
+          "downstream_max_pu": 1.043650443087627,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.90189518013268,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 250,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9644117066071278,
+          "downstream_max_pu": 1.0439036461133744,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.90181019489287,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 300,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9651275620252384,
+          "downstream_max_pu": 1.044150053714418,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89479124283591,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 350,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.965823702658521,
+          "downstream_max_pu": 1.044401259386301,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89361369024449,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 400,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9665148080249587,
+          "downstream_max_pu": 1.044651869489358,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89243847002479,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 450,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9672009121189564,
+          "downstream_max_pu": 1.0449018654613147,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89126578749654,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 500,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9678820469706061,
+          "downstream_max_pu": 1.0451512309681366,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89009583633131,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 550,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9685582454589223,
+          "downstream_max_pu": 1.0453999484711203,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.88892879924384,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 600,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9692295392042255,
+          "downstream_max_pu": 1.0456480025731885,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.88776484938299,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 650,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9698959601649382,
+          "downstream_max_pu": 1.0458953762962098,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.88660414825945,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 700,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9705575386423166,
+          "downstream_max_pu": 1.046142055103485,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.88544684832354,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 750,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9712143065394744,
+          "downstream_max_pu": 1.0463880226250915,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.88429309313503,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 800,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9718662930505324,
+          "downstream_max_pu": 1.0466332647096366,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.88314301563894,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 850,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9725135296791133,
+          "downstream_max_pu": 1.04687776532558,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.88199674180096,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 900,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9731560443776384,
+          "downstream_max_pu": 1.0471215118347192,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.88085438779987,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 950,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.973793867692392,
+          "downstream_max_pu": 1.047364488696368,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.87971606244147,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1000,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9744270280045384,
+          "downstream_max_pu": 1.0476066823547316,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.87858186580084,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1050,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9750555526084519,
+          "downstream_max_pu": 1.047848080870873,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.87745189093602,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1100,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9756794716962847,
+          "downstream_max_pu": 1.0480886683930648,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.87632622328353,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1150,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9762988113770068,
+          "downstream_max_pu": 1.0483284338431686,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.87520494080944,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1200,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9769135990534679,
+          "downstream_max_pu": 1.0485673640122262,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.87408811389544,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1250,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9775238610409979,
+          "downstream_max_pu": 1.048805445620033,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.8729764572253,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1300,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9781296178482459,
+          "downstream_max_pu": 1.0490426593345177,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.87187534323984,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1350,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9787313497341662,
+          "downstream_max_pu": 1.0492775692325367,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.87079177497999,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1400,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.979329941879023,
+          "downstream_max_pu": 1.0495076607426257,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.86969315787616,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1450,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9799241052216854,
+          "downstream_max_pu": 1.0497368951288109,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.86859916824856,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1500,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9805138646422334,
+          "downstream_max_pu": 1.0499652609307242,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.8675098386661,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1550,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": false,
+          "voltage_pass": false,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9810992438030157,
+          "downstream_max_pu": 1.0501927480314492,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.86642519462647,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        }
+      ],
+      "hosting_capacity_kw": 1500,
+      "first_failing_case": {
+        "pv_kw": 1550,
+        "pf": 1.0,
+        "storage_charge_kw": 0.0,
+        "ev_kw": 0.0,
+        "overall_pass": false,
+        "voltage_pass": false,
+        "thermal_pass": true,
+        "downstream_min_pu": 0.9810992438030157,
+        "downstream_max_pu": 1.0501927480314492,
+        "max_voltage_bus": "675",
+        "limiting_thermal": {
+          "element": "Transformer.xfm1",
+          "loading_pct": 100.86642519462647,
+          "rating_basis": "kVA",
+          "baseline_loading_pct": 100.9019664299532,
+          "allowed_loading_pct": 101.9019664299532
+        }
+      },
+      "step_kw": 50
+    },
+    "absorbing_vars_pf_minus_0_95": {
+      "baseline": {
+        "converged": true,
+        "voltage_pass": true,
+        "thermal_pass": true,
+        "overall_pass": true,
+        "downstream_min_pu": 0.9608427430890604,
+        "downstream_max_pu": 1.0426313498623851,
+        "min_voltage_bus": "611",
+        "max_voltage_bus": "675",
+        "total_power_kw_kvar": [
+          -3567.0537784187272,
+          -1736.4395103613474
+        ],
+        "thermal": [
+          {
+            "element": "Line.650632",
+            "loading_pct": 147.93552435283098,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.632670",
+            "loading_pct": 120.4726017279708,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.670671",
+            "loading_pct": 118.44242848669302,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.671680",
+            "loading_pct": 0.00014937875249263795,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.632633",
+            "loading_pct": 20.473444998317255,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.632645",
+            "loading_pct": 35.82737021329447,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.645646",
+            "loading_pct": 16.094319651998006,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.692675",
+            "loading_pct": 51.71044829790917,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.671684",
+            "loading_pct": 17.788150240433175,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.684611",
+            "loading_pct": 17.788150240433882,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.684652",
+            "loading_pct": 15.678678870537759,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.671692",
+            "loading_pct": 57.733289214942346,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Transformer.sub",
+            "loading_pct": 79.34505613159386,
+            "rating_basis": "kVA"
+          },
+          {
+            "element": "Transformer.reg1",
+            "loading_pct": 85.65844896143444,
+            "rating_basis": "kVA"
+          },
+          {
+            "element": "Transformer.reg2",
+            "loading_pct": 62.672993802597865,
+            "rating_basis": "kVA"
+          },
+          {
+            "element": "Transformer.reg3",
+            "loading_pct": 90.10042189598656,
+            "rating_basis": "kVA"
+          },
+          {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.9019664299532,
+            "rating_basis": "kVA"
+          }
+        ],
+        "limiting_thermal": null
+      },
+      "rows": [
+        {
+          "pv_kw": 0,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9608427430890604,
+          "downstream_max_pu": 1.0426313498623851,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Line.650632",
+            "loading_pct": 147.93552435283098,
+            "rating_basis": "NormAmps",
+            "baseline_loading_pct": 147.93552435283098,
+            "allowed_loading_pct": 148.93552435283098
+          }
+        },
+        {
+          "pv_kw": 50,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.961048237116566,
+          "downstream_max_pu": 1.0424393256032152,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.90432582275086,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 100,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9612633129641721,
+          "downstream_max_pu": 1.042234527598826,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.90198192967866,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 150,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9614663600285556,
+          "downstream_max_pu": 1.0420350237410951,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.90202158451746,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 200,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9616646950229651,
+          "downstream_max_pu": 1.0418347484372994,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.9020611304228,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 250,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9618583259720584,
+          "downstream_max_pu": 1.0416336790732472,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.90210076285672,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 300,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9620472619172215,
+          "downstream_max_pu": 1.0414317928241692,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.90214066889308,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 350,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9622315106896512,
+          "downstream_max_pu": 1.0412290669526914,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.90218102702251,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 400,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.96241108006852,
+          "downstream_max_pu": 1.0410254801892729,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.90222200838522,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 450,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9625859785891792,
+          "downstream_max_pu": 1.0408210091271344,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.90226377684894,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 500,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9627562134839236,
+          "downstream_max_pu": 1.0406156333831638,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.90230648986329,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 550,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9629217925025185,
+          "downstream_max_pu": 1.0404093308750648,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.90235029866223,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 600,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9630827232059757,
+          "downstream_max_pu": 1.0402020797268607,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.90239534893166,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 650,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9632451263264398,
+          "downstream_max_pu": 1.0399858281227317,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89802856970326,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 700,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9633964891927244,
+          "downstream_max_pu": 1.0397763088513134,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89778154053481,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 750,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9635431294795651,
+          "downstream_max_pu": 1.0395658320517809,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89754156909167,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 800,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9636850548440873,
+          "downstream_max_pu": 1.0393543798185079,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89730862463088,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 850,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9638222739144469,
+          "downstream_max_pu": 1.0391419330418876,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.8970826749956,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 900,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.963954792990302,
+          "downstream_max_pu": 1.0389284743215723,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89686368482772,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 950,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9640826198169964,
+          "downstream_max_pu": 1.0387139854532443,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89665161881581,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1000,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9642057607170129,
+          "downstream_max_pu": 1.0384984481435562,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89644643756998,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1050,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9643242229973336,
+          "downstream_max_pu": 1.0382818441972343,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89624810222391,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1100,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9644380113264518,
+          "downstream_max_pu": 1.038064156786492,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89605656980102,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1150,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9645471312662507,
+          "downstream_max_pu": 1.0378453684463536,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89587179670687,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1200,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9646515881951091,
+          "downstream_max_pu": 1.0376254614005036,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89569373730781,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1250,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9647513869298769,
+          "downstream_max_pu": 1.0374044178490756,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89552234371699,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1300,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9648465311809375,
+          "downstream_max_pu": 1.0371822214224724,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89535756693742,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1350,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9649370254673392,
+          "downstream_max_pu": 1.0369588543962738,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89519935636899,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1400,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9650228719900593,
+          "downstream_max_pu": 1.0367343005905265,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89504765848197,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1450,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9651040745829688,
+          "downstream_max_pu": 1.0365085426238376,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89490241993867,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1500,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9651806355170492,
+          "downstream_max_pu": 1.0362815640676675,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89476358512539,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1550,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9652525567362114,
+          "downstream_max_pu": 1.0360533479739722,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89463109635807,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1600,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9653198404308472,
+          "downstream_max_pu": 1.0358238774963595,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89450489582758,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1650,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.96538248708832,
+          "downstream_max_pu": 1.0355931365347648,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89438492327223,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1700,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9654404984284475,
+          "downstream_max_pu": 1.0353611080902712,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89427111884615,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1750,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9654938740901406,
+          "downstream_max_pu": 1.0351277761605642,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89416342023175,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1800,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9655426149375433,
+          "downstream_max_pu": 1.0348931238464925,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.8940617657918,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1850,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9655867197561817,
+          "downstream_max_pu": 1.0346571352097,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89396609169955,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1900,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9656261876612585,
+          "downstream_max_pu": 1.0344197937816835,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89387633413504,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 1950,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9656610182274148,
+          "downstream_max_pu": 1.0341810827426299,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89379242990432,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2000,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9656912087106442,
+          "downstream_max_pu": 1.0339409866107145,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89371431431069,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2050,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9657167571808588,
+          "downstream_max_pu": 1.0336994884841157,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89364192282898,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2100,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9657376617891408,
+          "downstream_max_pu": 1.0334565713535608,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89357519187172,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2150,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9657539187630335,
+          "downstream_max_pu": 1.0332122200057947,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89351405826103,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2200,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9657655251328856,
+          "downstream_max_pu": 1.0329664170077297,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89345845856184,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2250,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9657724762655255,
+          "downstream_max_pu": 1.0327191470319008,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89340833106567,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2300,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9657747689677212,
+          "downstream_max_pu": 1.0324703918205598,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89336361439011,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2350,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9657723980057125,
+          "downstream_max_pu": 1.0322201354477833,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.8933242490612,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2400,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9657653577201771,
+          "downstream_max_pu": 1.0319683618769657,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.8932901771598,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2450,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9657536431620852,
+          "downstream_max_pu": 1.0317150534011377,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89326134235446,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2500,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9657372482257115,
+          "downstream_max_pu": 1.031460192667443,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89323768984715,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2550,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9657161665098082,
+          "downstream_max_pu": 1.0312037631547284,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89321916863403,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2600,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9656903914739122,
+          "downstream_max_pu": 1.0309457469283905,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89320572910663,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2650,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9656599155580791,
+          "downstream_max_pu": 1.0306861265240104,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89319732438703,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2700,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9656247311675532,
+          "downstream_max_pu": 1.030424884831641,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89319391200611,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2750,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9655848304872277,
+          "downstream_max_pu": 1.0301620030607597,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89319545126206,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2800,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9655402059445144,
+          "downstream_max_pu": 1.0298974623127246,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.89320190624814,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2850,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9654908475947347,
+          "downstream_max_pu": 1.0296312452016008,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.8932132441172,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2900,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.96565637264831,
+          "downstream_max_pu": 1.0361636074378726,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.88463824169614,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 2950,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9656017227481988,
+          "downstream_max_pu": 1.035899720907797,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.88468668607284,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 3000,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9655423050049126,
+          "downstream_max_pu": 1.0356343131904897,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.884742555416,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 3050,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9654781097153587,
+          "downstream_max_pu": 1.0353673696511996,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.88480583129332,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 3100,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": true,
+          "voltage_pass": true,
+          "thermal_pass": true,
+          "downstream_min_pu": 0.9654091241048187,
+          "downstream_max_pu": 1.0350988783305355,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.88487649489811,
+            "rating_basis": "kVA",
+            "baseline_loading_pct": 100.9019664299532,
+            "allowed_loading_pct": 101.9019664299532
+          }
+        },
+        {
+          "pv_kw": 3150,
+          "pf": -0.95,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 0.0,
+          "overall_pass": false,
+          "voltage_pass": true,
+          "thermal_pass": false,
+          "downstream_min_pu": 0.9653353380299435,
+          "downstream_max_pu": 1.0348288248761752,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Line.692675",
+            "loading_pct": 100.62167987868898,
+            "rating_basis": "NormAmps",
+            "baseline_loading_pct": 51.71044829790917,
+            "allowed_loading_pct": 100.0
+          }
+        }
+      ],
+      "hosting_capacity_kw": 3100,
+      "first_failing_case": {
+        "pv_kw": 3150,
+        "pf": -0.95,
+        "storage_charge_kw": 0.0,
+        "ev_kw": 0.0,
+        "overall_pass": false,
+        "voltage_pass": true,
+        "thermal_pass": false,
+        "downstream_min_pu": 0.9653353380299435,
+        "downstream_max_pu": 1.0348288248761752,
+        "max_voltage_bus": "675",
+        "limiting_thermal": {
+          "element": "Line.692675",
+          "loading_pct": 100.62167987868898,
+          "rating_basis": "NormAmps",
+          "baseline_loading_pct": 51.71044829790917,
+          "allowed_loading_pct": 100.0
+        }
+      },
+      "step_kw": 50
+    },
+    "bess_charging_500kw": {
+      "baseline": {
+        "converged": true,
+        "voltage_pass": true,
+        "thermal_pass": true,
+        "overall_pass": true,
+        "downstream_min_pu": 0.9608427430890604,
+        "downstream_max_pu": 1.0426313498623851,
+        "min_voltage_bus": "611",
+        "max_voltage_bus": "675",
+        "total_power_kw_kvar": [
+          -3567.0537784187272,
+          -1736.4395103613474
+        ],
+        "thermal": [
+          {
+            "element": "Line.650632",
+            "loading_pct": 147.93552435283098,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.632670",
+            "loading_pct": 120.4726017279708,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.670671",
+            "loading_pct": 118.44242848669302,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.671680",
+            "loading_pct": 0.00014937875249263795,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.632633",
+            "loading_pct": 20.473444998317255,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.632645",
+            "loading_pct": 35.82737021329447,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.645646",
+            "loading_pct": 16.094319651998006,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.692675",
+            "loading_pct": 51.71044829790917,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.671684",
+            "loading_pct": 17.788150240433175,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.684611",
+            "loading_pct": 17.788150240433882,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.684652",
+            "loading_pct": 15.678678870537759,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.671692",
+            "loading_pct": 57.733289214942346,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Transformer.sub",
+            "loading_pct": 79.34505613159386,
+            "rating_basis": "kVA"
+          },
+          {
+            "element": "Transformer.reg1",
+            "loading_pct": 85.65844896143444,
+            "rating_basis": "kVA"
+          },
+          {
+            "element": "Transformer.reg2",
+            "loading_pct": 62.672993802597865,
+            "rating_basis": "kVA"
+          },
+          {
+            "element": "Transformer.reg3",
+            "loading_pct": 90.10042189598656,
+            "rating_basis": "kVA"
+          },
+          {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.9019664299532,
+            "rating_basis": "kVA"
+          }
+        ],
+        "limiting_thermal": null
+      },
+      "rows": [
+        {
+          "pv_kw": 0,
+          "pf": 1.0,
+          "storage_charge_kw": 500,
+          "ev_kw": 0.0,
+          "overall_pass": false,
+          "voltage_pass": true,
+          "thermal_pass": false,
+          "downstream_min_pu": 0.9604002018297644,
+          "downstream_max_pu": 1.046556601063045,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Line.632670",
+            "loading_pct": 137.5211268866554,
+            "rating_basis": "NormAmps",
+            "baseline_loading_pct": 120.4726017279708,
+            "allowed_loading_pct": 121.4726017279708
+          }
+        }
+      ],
+      "hosting_capacity_kw": null,
+      "first_failing_case": {
+        "pv_kw": 0,
+        "pf": 1.0,
+        "storage_charge_kw": 500,
+        "ev_kw": 0.0,
+        "overall_pass": false,
+        "voltage_pass": true,
+        "thermal_pass": false,
+        "downstream_min_pu": 0.9604002018297644,
+        "downstream_max_pu": 1.046556601063045,
+        "max_voltage_bus": "675",
+        "limiting_thermal": {
+          "element": "Line.632670",
+          "loading_pct": 137.5211268866554,
+          "rating_basis": "NormAmps",
+          "baseline_loading_pct": 120.4726017279708,
+          "allowed_loading_pct": 121.4726017279708
+        }
+      },
+      "step_kw": 50
+    },
+    "ev_load_500kw": {
+      "baseline": {
+        "converged": true,
+        "voltage_pass": true,
+        "thermal_pass": true,
+        "overall_pass": true,
+        "downstream_min_pu": 0.9608427430890604,
+        "downstream_max_pu": 1.0426313498623851,
+        "min_voltage_bus": "611",
+        "max_voltage_bus": "675",
+        "total_power_kw_kvar": [
+          -3567.0537784187272,
+          -1736.4395103613474
+        ],
+        "thermal": [
+          {
+            "element": "Line.650632",
+            "loading_pct": 147.93552435283098,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.632670",
+            "loading_pct": 120.4726017279708,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.670671",
+            "loading_pct": 118.44242848669302,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.671680",
+            "loading_pct": 0.00014937875249263795,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.632633",
+            "loading_pct": 20.473444998317255,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.632645",
+            "loading_pct": 35.82737021329447,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.645646",
+            "loading_pct": 16.094319651998006,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.692675",
+            "loading_pct": 51.71044829790917,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.671684",
+            "loading_pct": 17.788150240433175,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.684611",
+            "loading_pct": 17.788150240433882,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.684652",
+            "loading_pct": 15.678678870537759,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Line.671692",
+            "loading_pct": 57.733289214942346,
+            "rating_basis": "NormAmps"
+          },
+          {
+            "element": "Transformer.sub",
+            "loading_pct": 79.34505613159386,
+            "rating_basis": "kVA"
+          },
+          {
+            "element": "Transformer.reg1",
+            "loading_pct": 85.65844896143444,
+            "rating_basis": "kVA"
+          },
+          {
+            "element": "Transformer.reg2",
+            "loading_pct": 62.672993802597865,
+            "rating_basis": "kVA"
+          },
+          {
+            "element": "Transformer.reg3",
+            "loading_pct": 90.10042189598656,
+            "rating_basis": "kVA"
+          },
+          {
+            "element": "Transformer.xfm1",
+            "loading_pct": 100.9019664299532,
+            "rating_basis": "kVA"
+          }
+        ],
+        "limiting_thermal": null
+      },
+      "rows": [
+        {
+          "pv_kw": 0,
+          "pf": 1.0,
+          "storage_charge_kw": 0.0,
+          "ev_kw": 500,
+          "overall_pass": false,
+          "voltage_pass": true,
+          "thermal_pass": false,
+          "downstream_min_pu": 0.9604975089292189,
+          "downstream_max_pu": 1.0476326800236346,
+          "max_voltage_bus": "675",
+          "limiting_thermal": {
+            "element": "Line.632670",
+            "loading_pct": 137.4266888041567,
+            "rating_basis": "NormAmps",
+            "baseline_loading_pct": 120.4726017279708,
+            "allowed_loading_pct": 121.4726017279708
+          }
+        }
+      ],
+      "hosting_capacity_kw": null,
+      "first_failing_case": {
+        "pv_kw": 0,
+        "pf": 1.0,
+        "storage_charge_kw": 0.0,
+        "ev_kw": 500,
+        "overall_pass": false,
+        "voltage_pass": true,
+        "thermal_pass": false,
+        "downstream_min_pu": 0.9604975089292189,
+        "downstream_max_pu": 1.0476326800236346,
+        "max_voltage_bus": "675",
+        "limiting_thermal": {
+          "element": "Line.632670",
+          "loading_pct": 137.4266888041567,
+          "rating_basis": "NormAmps",
+          "baseline_loading_pct": 120.4726017279708,
+          "allowed_loading_pct": 121.4726017279708
+        }
+      },
+      "step_kw": 50
+    }
+  },
+  "element_probes": {
+    "pv_500kw": {
+      "converged": true,
+      "voltage_pass": true,
+      "thermal_pass": true,
+      "overall_pass": true,
+      "downstream_min_pu": 0.9678820469706061,
+      "downstream_max_pu": 1.0451512309681366,
+      "min_voltage_bus": "611",
+      "max_voltage_bus": "675",
+      "total_power_kw_kvar": [
+        -3046.513057892353,
+        -1651.0210398649874
+      ],
+      "thermal": [
+        {
+          "element": "Line.650632",
+          "loading_pct": 130.7626870081901,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.632670",
+          "loading_pct": 103.55637785685153,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.670671",
+          "loading_pct": 101.52631133441201,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.671680",
+          "loading_pct": 0.0001497155915656108,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.632633",
+          "loading_pct": 20.388360429350932,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.632645",
+          "loading_pct": 35.8384689532903,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.645646",
+          "loading_pct": 16.129554037983176,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.692675",
+          "loading_pct": 33.63297560354146,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.671684",
+          "loading_pct": 17.795592075254604,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.684611",
+          "loading_pct": 17.79559207525574,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.684652",
+          "loading_pct": 15.797202123131461,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.671692",
+          "loading_pct": 40.17546448026541,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Transformer.sub",
+          "loading_pct": 69.30256066277501,
+          "rating_basis": "kVA"
+        },
+        {
+          "element": "Transformer.reg1",
+          "loading_pct": 75.39814232112057,
+          "rating_basis": "kVA"
+        },
+        {
+          "element": "Transformer.reg2",
+          "loading_pct": 53.17554155457447,
+          "rating_basis": "kVA"
+        },
+        {
+          "element": "Transformer.reg3",
+          "loading_pct": 79.64231752343197,
+          "rating_basis": "kVA"
+        },
+        {
+          "element": "Transformer.xfm1",
+          "loading_pct": 100.89009583633131,
+          "rating_basis": "kVA"
+        }
+      ],
+      "limiting_thermal": null
+    },
+    "bess_charge_500kw": {
+      "converged": true,
+      "voltage_pass": true,
+      "thermal_pass": true,
+      "overall_pass": true,
+      "downstream_min_pu": 0.9604002018297644,
+      "downstream_max_pu": 1.046556601063045,
+      "min_voltage_bus": "611",
+      "max_voltage_bus": "675",
+      "total_power_kw_kvar": [
+        -4099.367285027411,
+        -1829.5589743116188
+      ],
+      "thermal": [
+        {
+          "element": "Line.650632",
+          "loading_pct": 164.8924168780908,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.632670",
+          "loading_pct": 137.5211268866554,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.670671",
+          "loading_pct": 135.30041084058857,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.671680",
+          "loading_pct": 0.00014998242001288285,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.632633",
+          "loading_pct": 20.424432798202805,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.632645",
+          "loading_pct": 35.78109206670499,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.645646",
+          "loading_pct": 16.160313146017153,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.692675",
+          "loading_pct": 69.66257477890994,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.671684",
+          "loading_pct": 17.78845920187488,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.684611",
+          "loading_pct": 17.788459201877256,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.684652",
+          "loading_pct": 15.663542046535172,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.671692",
+          "loading_pct": 75.37144141773423,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Transformer.sub",
+          "loading_pct": 89.78217680131897,
+          "rating_basis": "kVA"
+        },
+        {
+          "element": "Transformer.reg1",
+          "loading_pct": 96.3601298946977,
+          "rating_basis": "kVA"
+        },
+        {
+          "element": "Transformer.reg2",
+          "loading_pct": 72.44559332015778,
+          "rating_basis": "kVA"
+        },
+        {
+          "element": "Transformer.reg3",
+          "loading_pct": 101.02089864659142,
+          "rating_basis": "kVA"
+        },
+        {
+          "element": "Transformer.xfm1",
+          "loading_pct": 100.89068132173,
+          "rating_basis": "kVA"
+        }
+      ],
+      "limiting_thermal": null
+    },
+    "bess_discharge_500kw": {
+      "converged": true,
+      "voltage_pass": true,
+      "thermal_pass": true,
+      "overall_pass": true,
+      "downstream_min_pu": 0.9678820469706061,
+      "downstream_max_pu": 1.0451512309681366,
+      "min_voltage_bus": "611",
+      "max_voltage_bus": "675",
+      "total_power_kw_kvar": [
+        -3046.513057892353,
+        -1651.0210398649874
+      ],
+      "thermal": [
+        {
+          "element": "Line.650632",
+          "loading_pct": 130.7626870081901,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.632670",
+          "loading_pct": 103.55637785685153,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.670671",
+          "loading_pct": 101.52631133441201,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.671680",
+          "loading_pct": 0.0001497155915656108,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.632633",
+          "loading_pct": 20.388360429350932,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.632645",
+          "loading_pct": 35.8384689532903,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.645646",
+          "loading_pct": 16.129554037983176,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.692675",
+          "loading_pct": 33.63297560354146,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.671684",
+          "loading_pct": 17.795592075254604,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.684611",
+          "loading_pct": 17.79559207525574,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.684652",
+          "loading_pct": 15.797202123131461,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.671692",
+          "loading_pct": 40.17546448026541,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Transformer.sub",
+          "loading_pct": 69.30256066277501,
+          "rating_basis": "kVA"
+        },
+        {
+          "element": "Transformer.reg1",
+          "loading_pct": 75.39814232112057,
+          "rating_basis": "kVA"
+        },
+        {
+          "element": "Transformer.reg2",
+          "loading_pct": 53.17554155457447,
+          "rating_basis": "kVA"
+        },
+        {
+          "element": "Transformer.reg3",
+          "loading_pct": 79.64231752343197,
+          "rating_basis": "kVA"
+        },
+        {
+          "element": "Transformer.xfm1",
+          "loading_pct": 100.89009583633131,
+          "rating_basis": "kVA"
+        }
+      ],
+      "limiting_thermal": null
+    },
+    "ev_500kw": {
+      "converged": true,
+      "voltage_pass": true,
+      "thermal_pass": true,
+      "overall_pass": true,
+      "downstream_min_pu": 0.9604975089292189,
+      "downstream_max_pu": 1.0476326800236346,
+      "min_voltage_bus": "611",
+      "max_voltage_bus": "675",
+      "total_power_kw_kvar": [
+        -4096.602950932024,
+        -1826.040857640196
+      ],
+      "thermal": [
+        {
+          "element": "Line.650632",
+          "loading_pct": 164.79414788280667,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.632670",
+          "loading_pct": 137.4266888041567,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.670671",
+          "loading_pct": 135.02898494677785,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.671680",
+          "loading_pct": 18.01320058601927,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.632633",
+          "loading_pct": 20.421367988783743,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.632645",
+          "loading_pct": 35.782202049780096,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.645646",
+          "loading_pct": 16.16052693997343,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.692675",
+          "loading_pct": 51.74859830797619,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.671684",
+          "loading_pct": 17.788540236411603,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.684611",
+          "loading_pct": 17.788540236410935,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.684652",
+          "loading_pct": 15.667889959388354,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Line.671692",
+          "loading_pct": 57.77150984955265,
+          "rating_basis": "NormAmps"
+        },
+        {
+          "element": "Transformer.sub",
+          "loading_pct": 89.70302325214865,
+          "rating_basis": "kVA"
+        },
+        {
+          "element": "Transformer.reg1",
+          "loading_pct": 96.1899160063316,
+          "rating_basis": "kVA"
+        },
+        {
+          "element": "Transformer.reg2",
+          "loading_pct": 72.43758689875268,
+          "rating_basis": "kVA"
+        },
+        {
+          "element": "Transformer.reg3",
+          "loading_pct": 100.96070780917852,
+          "rating_basis": "kVA"
+        },
+        {
+          "element": "Transformer.xfm1",
+          "loading_pct": 100.89033699587627,
+          "rating_basis": "kVA"
+        }
+      ],
+      "limiting_thermal": null
+    }
+  }
+}

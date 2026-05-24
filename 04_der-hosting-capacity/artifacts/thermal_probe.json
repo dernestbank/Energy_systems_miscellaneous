@@ -1,0 +1,108 @@
+{
+  "lines": [
+    {
+      "line": "650632",
+      "norm_amps": 400.0,
+      "emerg_amps": 600.0,
+      "max_current_a": 591.7420974113239
+    },
+    {
+      "line": "632670",
+      "norm_amps": 400.0,
+      "emerg_amps": 600.0,
+      "max_current_a": 481.8904069118832
+    },
+    {
+      "line": "670671",
+      "norm_amps": 400.0,
+      "emerg_amps": 600.0,
+      "max_current_a": 473.76971394677213
+    },
+    {
+      "line": "671680",
+      "norm_amps": 400.0,
+      "emerg_amps": 600.0,
+      "max_current_a": 0.0005975150099705518
+    },
+    {
+      "line": "632633",
+      "norm_amps": 400.0,
+      "emerg_amps": 600.0,
+      "max_current_a": 81.89377999326902
+    },
+    {
+      "line": "632645",
+      "norm_amps": 400.0,
+      "emerg_amps": 600.0,
+      "max_current_a": 143.3094808531779
+    },
+    {
+      "line": "645646",
+      "norm_amps": 400.0,
+      "emerg_amps": 600.0,
+      "max_current_a": 64.37727860799203
+    },
+    {
+      "line": "692675",
+      "norm_amps": 400.0,
+      "emerg_amps": 600.0,
+      "max_current_a": 206.84179319163667
+    },
+    {
+      "line": "671684",
+      "norm_amps": 400.0,
+      "emerg_amps": 600.0,
+      "max_current_a": 71.1526009617327
+    },
+    {
+      "line": "684611",
+      "norm_amps": 400.0,
+      "emerg_amps": 600.0,
+      "max_current_a": 71.15260096173553
+    },
+    {
+      "line": "684652",
+      "norm_amps": 400.0,
+      "emerg_amps": 600.0,
+      "max_current_a": 62.71471548215103
+    },
+    {
+      "line": "671692",
+      "norm_amps": 400.0,
+      "emerg_amps": 600.0,
+      "max_current_a": 230.93315685976935
+    }
+  ],
+  "transformers": [
+    {
+      "transformer": "sub",
+      "kva_rating": 5000.0,
+      "terminal1_kva": 3967.252806579693,
+      "loading_pct": 79.34505613159386
+    },
+    {
+      "transformer": "reg1",
+      "kva_rating": 1666.0,
+      "terminal1_kva": 1427.069759697498,
+      "loading_pct": 85.65844896143444
+    },
+    {
+      "transformer": "reg2",
+      "kva_rating": 1666.0,
+      "terminal1_kva": 1044.1320767512805,
+      "loading_pct": 62.672993802597865
+    },
+    {
+      "transformer": "reg3",
+      "kva_rating": 1666.0,
+      "terminal1_kva": 1501.073028787136,
+      "loading_pct": 90.10042189598656
+    },
+    {
+      "transformer": "xfm1",
+      "kva_rating": 500.0,
+      "terminal1_kva": 504.509832149766,
+      "loading_pct": 100.9019664299532
+    }
+  ]
+}
