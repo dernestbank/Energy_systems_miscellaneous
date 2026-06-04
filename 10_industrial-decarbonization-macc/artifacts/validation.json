@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "pytest_exit_code": 0,
+  "pytest_output": "..........                                                               [100%]\n10 passed in 0.08s",
+  "baseline_emissions_pass": true,
+  "baseline_cost_pass": true,
+  "capital_constraint_pass": true,
+  "annual_cost_constraint_pass": true,
+  "target_constraint_pass": true,
+  "negative_electrification_preserved": true,
+  "grid_break_even_direction_pass": true,
+  "macc_csv_rows": 8,
+  "macc_csv_pass": true,
+  "roadmap_rows": 3,
+  "roadmaps_pass": true,
+  "svg_parse_pass": true
+}

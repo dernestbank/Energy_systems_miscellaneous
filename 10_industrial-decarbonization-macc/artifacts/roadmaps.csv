@@ -1,0 +1,4 @@
+roadmap,measures,capex_usd,annual_net_cost_usd_y,abatement_tco2e_y
+Capital <= USD 3.0M,electricity_efficiency;heat_recovery;renewable_electricity;low_carbon_fuel;green_hydrogen;waste_reduction,2550000,937922.1716264372,6757.75
+Annual net cost <= USD 300k/y,electricity_efficiency;heat_recovery;renewable_electricity;low_carbon_fuel;waste_reduction,2050000,278776.8204177413,5961.85
+Minimum cost for >=40% baseline reduction,electricity_efficiency;heat_recovery;renewable_electricity;low_carbon_fuel,1800000,275273.13026978576,5601.85

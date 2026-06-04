@@ -1,0 +1,228 @@
+{
+  "input_label": "SYNTHETIC REPRESENTATIVE INDUSTRIAL FACILITY",
+  "baseline": {
+    "electricity_emissions_tco2e_y": 7600.0,
+    "natural_gas_emissions_tco2_y": 5306.0,
+    "waste_emissions_tco2e_y": 900.0,
+    "total_emissions_tco2e_y": 13806.0,
+    "electricity_cost_usd_y": 1400000.0,
+    "natural_gas_cost_usd_y": 600000.0,
+    "waste_cost_usd_y": 150000.0,
+    "total_energy_waste_cost_usd_y": 2150000.0
+  },
+  "facility_assumptions": {
+    "electricity_mwh_y": 20000.0,
+    "natural_gas_mmbtu_y": 100000.0,
+    "waste_landfill_t_y": 2000.0,
+    "electricity_price_usd_mwh": 70.0,
+    "natural_gas_price_usd_mmbtu": 6.0,
+    "landfill_cost_usd_t": 75.0,
+    "grid_factor_tco2e_mwh": 0.38,
+    "natural_gas_factor_tco2_mmbtu": 0.05306,
+    "waste_factor_tco2e_t": 0.45,
+    "discount_rate": 0.08
+  },
+  "measures": [
+    {
+      "key": "electricity_efficiency",
+      "name": "Electricity efficiency",
+      "category": "Energy efficiency",
+      "capex_usd": 600000,
+      "lifetime_y": 10,
+      "electricity_change_mwh_y": -1600.0,
+      "gas_change_mmbtu_y": 0.0,
+      "waste_change_t_y": 0.0,
+      "operating_cost_change_usd_y": -102000.0,
+      "annualized_capex_usd_y": 89417.6932182452,
+      "annual_net_cost_usd_y": -12582.3067817548,
+      "abatement_tco2e_y": 608.0,
+      "macc_usd_tco2e": -20.694583522623027,
+      "note": "Synthetic 8% electricity reduction."
+    },
+    {
+      "key": "heat_recovery",
+      "name": "Passive heat recovery",
+      "category": "Heat recovery",
+      "capex_usd": 900000,
+      "lifetime_y": 15,
+      "electricity_change_mwh_y": 0.0,
+      "gas_change_mmbtu_y": -12000.0,
+      "waste_change_t_y": 0.0,
+      "operating_cost_change_usd_y": -57000.0,
+      "annualized_capex_usd_y": 105146.59044241799,
+      "annual_net_cost_usd_y": 48146.59044241799,
+      "abatement_tco2e_y": 636.72,
+      "macc_usd_tco2e": 75.61658255185637,
+      "note": "Synthetic 12% natural-gas reduction."
+    },
+    {
+      "key": "process_electrification",
+      "name": "Direct process electrification",
+      "category": "Electrification",
+      "capex_usd": 800000,
+      "lifetime_y": 15,
+      "electricity_change_mwh_y": 5000.0,
+      "gas_change_mmbtu_y": -20000.0,
+      "waste_change_t_y": 0.0,
+      "operating_cost_change_usd_y": 245000.0,
+      "annualized_capex_usd_y": 93463.635948816,
+      "annual_net_cost_usd_y": 338463.63594881597,
+      "abatement_tco2e_y": -838.8,
+      "macc_usd_tco2e": null,
+      "note": "Synthetic 20% gas replacement; 0.25 MWh electricity per MMBtu gas avoided."
+    },
+    {
+      "key": "industrial_heat_pump",
+      "name": "Industrial heat pump",
+      "category": "Electrification",
+      "capex_usd": 1200000,
+      "lifetime_y": 15,
+      "electricity_change_mwh_y": 1172.2840000000003,
+      "gas_change_mmbtu_y": -15000.0,
+      "waste_change_t_y": 0.0,
+      "operating_cost_change_usd_y": 12059.88000000002,
+      "annualized_capex_usd_y": 140195.45392322398,
+      "annual_net_cost_usd_y": 152255.333923224,
+      "abatement_tco2e_y": 350.43208,
+      "macc_usd_tco2e": 434.47886940951304,
+      "note": "Synthetic COP=3; displaced gas useful-heat efficiency=80%."
+    },
+    {
+      "key": "renewable_electricity",
+      "name": "Renewable electricity procurement",
+      "category": "Renewable electricity",
+      "capex_usd": 0,
+      "lifetime_y": 10,
+      "electricity_change_mwh_y": 0.0,
+      "gas_change_mmbtu_y": 0.0,
+      "waste_change_t_y": 0.0,
+      "operating_cost_change_usd_y": 100000.0,
+      "annualized_capex_usd_y": 0.0,
+      "annual_net_cost_usd_y": 100000.0,
+      "abatement_tco2e_y": 3800.0,
+      "macc_usd_tco2e": 26.31578947368421,
+      "note": "Synthetic 50% baseline-load coverage at USD 10/MWh premium; operational emissions only."
+    },
+    {
+      "key": "low_carbon_fuel",
+      "name": "Lower-carbon fuel switching",
+      "category": "Low-carbon fuel",
+      "capex_usd": 300000,
+      "lifetime_y": 10,
+      "electricity_change_mwh_y": 0.0,
+      "gas_change_mmbtu_y": -15000.0,
+      "waste_change_t_y": 0.0,
+      "operating_cost_change_usd_y": 95000.0,
+      "annualized_capex_usd_y": 44708.8466091226,
+      "annual_net_cost_usd_y": 139708.8466091226,
+      "abatement_tco2e_y": 557.1300000000001,
+      "macc_usd_tco2e": 250.76525516328783,
+      "note": "Synthetic replacement fuel at USD 12/MMBtu and 30% of natural-gas operational CO2."
+    },
+    {
+      "key": "green_hydrogen",
+      "name": "Green hydrogen fuel substitution",
+      "category": "Hydrogen",
+      "capex_usd": 500000,
+      "lifetime_y": 10,
+      "electricity_change_mwh_y": 0.0,
+      "gas_change_mmbtu_y": -15000.0,
+      "waste_change_t_y": 0.0,
+      "operating_cost_change_usd_y": 584630.6068601583,
+      "annualized_capex_usd_y": 74514.74434853767,
+      "annual_net_cost_usd_y": 659145.3512086959,
+      "abatement_tco2e_y": 795.9000000000001,
+      "macc_usd_tco2e": 828.1760914797032,
+      "note": "Synthetic H2 price USD 5/kg; 0.1137 MMBtu/kg LHV conversion; upstream lifecycle emissions excluded."
+    },
+    {
+      "key": "waste_reduction",
+      "name": "Waste reduction / diversion",
+      "category": "Waste",
+      "capex_usd": 250000,
+      "lifetime_y": 8,
+      "electricity_change_mwh_y": 0.0,
+      "gas_change_mmbtu_y": 0.0,
+      "waste_change_t_y": -800.0,
+      "operating_cost_change_usd_y": -40000.0,
+      "annualized_capex_usd_y": 43503.690147955516,
+      "annual_net_cost_usd_y": 3503.6901479555163,
+      "abatement_tco2e_y": 360.0,
+      "macc_usd_tco2e": 9.732472633209767,
+      "note": "Synthetic 40% reduction in landfilled waste."
+    }
+  ],
+  "ranked_macc_keys": [
+    "electricity_efficiency",
+    "waste_reduction",
+    "renewable_electricity",
+    "heat_recovery",
+    "low_carbon_fuel",
+    "industrial_heat_pump",
+    "green_hydrogen",
+    "process_electrification"
+  ],
+  "capital_constrained_3m": {
+    "measures": [
+      "electricity_efficiency",
+      "heat_recovery",
+      "renewable_electricity",
+      "low_carbon_fuel",
+      "green_hydrogen",
+      "waste_reduction"
+    ],
+    "capex_usd": 2550000,
+    "annual_net_cost_usd_y": 937922.1716264372,
+    "abatement_tco2e_y": 6757.75
+  },
+  "annual_cost_constrained_300k": {
+    "measures": [
+      "electricity_efficiency",
+      "heat_recovery",
+      "renewable_electricity",
+      "low_carbon_fuel",
+      "waste_reduction"
+    ],
+    "capex_usd": 2050000,
+    "annual_net_cost_usd_y": 278776.8204177413,
+    "abatement_tco2e_y": 5961.85
+  },
+  "minimum_cost_40pct_target": {
+    "measures": [
+      "electricity_efficiency",
+      "heat_recovery",
+      "renewable_electricity",
+      "low_carbon_fuel"
+    ],
+    "capex_usd": 1800000,
+    "annual_net_cost_usd_y": 275273.13026978576,
+    "abatement_tco2e_y": 5601.85
+  },
+  "target_40pct_tco2e_y": 5522.400000000001,
+  "grid_sensitivity": [
+    {
+      "grid_factor_tco2e_mwh": 0.45,
+      "process_electrification_abatement_tco2e_y": -1188.8,
+      "heat_pump_abatement_tco2e_y": 268.3721999999999,
+      "renewable_electricity_abatement_tco2e_y": 4500.0
+    },
+    {
+      "grid_factor_tco2e_mwh": 0.38,
+      "process_electrification_abatement_tco2e_y": -838.8,
+      "heat_pump_abatement_tco2e_y": 350.43208,
+      "renewable_electricity_abatement_tco2e_y": 3800.0
+    },
+    {
+      "grid_factor_tco2e_mwh": 0.2,
+      "process_electrification_abatement_tco2e_y": 61.200000000000045,
+      "heat_pump_abatement_tco2e_y": 561.4432,
+      "renewable_electricity_abatement_tco2e_y": 2000.0
+    },
+    {
+      "grid_factor_tco2e_mwh": 0.05,
+      "process_electrification_abatement_tco2e_y": 811.2,
+      "heat_pump_abatement_tco2e_y": 737.2858000000001,
+      "renewable_electricity_abatement_tco2e_y": 500.0
+    }
+  ]
+}
