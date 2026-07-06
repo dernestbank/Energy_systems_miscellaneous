@@ -1,0 +1,155 @@
+# ---------------------------------------------------------------------------
+# Energy Systems Research Repository
+# Keep the repository focused on research code, models, notebooks, data notes,
+# figures, reports, and reproducible results. Exclude local tooling/scratch only.
+# ---------------------------------------------------------------------------
+
+# === AI / agent scratch and local assistant state ===
+.ai/
+.ai-work/
+.ai_work/
+.agent/
+.agents/
+.agent-work/
+.agent_work/
+.prompts/
+prompts/
+prompt-logs/
+prompt_logs/
+chat-logs/
+chat_logs/
+.llm/
+.llm-cache/
+llm-cache/
+.ai-cache/
+ai-cache/
+.codex/
+.claude/
+.cursor/
+.continue/
+.aider/
+.roo/
+.cline/
+.windsurf/
+.openai/
+chatgpt/
+claude/
+copilot-workspace/
+agent-scratch/
+agent_scratch/
+ai-scratch/
+ai_scratch/
+scratch/ai/
+scratch/agents/
+
+# Local AI conversation/export files
+*.chatlog
+*.promptlog
+*.llmlog
+*.conversation.json
+*.conversations.json
+*.chat.json
+*.prompt.json
+
+# === Secrets and machine-local configuration ===
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+secrets.yaml
+secrets.yml
+.secrets/
+credentials/
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# === Jupyter / research scratch ===
+.jupyter/
+.ipython/
+.nbsignatures.db
+*.nbconvert.ipynb
+*.autosave
+*.bak
+*.tmp
+*.temp
+*~
+tmp/
+temp/
+
+# === IDE / editor state ===
+.vscode/
+.idea/
+*.code-workspace
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# === Obsidian machine-local UI state ===
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/cache/
+.trash/
+
+# === Operating system noise ===
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+ehthumbs.db
+
+# === Logs and local runtime files ===
+*.log
+logs/
+*.pid
+*.pid.lock
+*.lock.tmp
+
+# === Build / package caches ===
+dist/
+build/
+site/
+.cache/
+node_modules/
+
+# === Energy-model transient/local outputs ===
+*.autosave
+*.tmp.csv
+*.tmp.parquet
+*.tmp.feather
+*.tmp.pkl
+
+# === Local exports that should not be versioned by default ===
+exports/local/
+artifacts/local/
+results/local/
+
+# === Large third-party / raw acquisition bundles (documented in references/SOURCES.md) ===
+**/data/raw/electricdss-tst/
+**/data/raw/opsd_time_series_*.csv
+**/data/raw/lbnl_ix_queue_data_file_*.xlsx
+**/data/raw/nyiso_2025_daily/
+**/.venv/
