@@ -1,0 +1,46 @@
+{
+  "retrieved_utc": "2026-08-29T17:58:02.757554+00:00",
+  "source": "Bundesnetzagentur | SMARD.de",
+  "license": "CC BY 4.0",
+  "series": {
+    "pv_actual": {
+      "filter": 4068,
+      "region": "DE",
+      "label": "Photovoltaic actual generation",
+      "unit": "MWh_per_hour",
+      "index_url": "https://www.smard.de/app/chart_data/4068/DE/index_hour.json",
+      "rows": 8760,
+      "start": "2025-01-01 00:00:00+00:00",
+      "end": "2025-12-31 23:00:00+00:00",
+      "sha256": "68c62a97f19b725f95c19d4418f0b015b0bb22122a6a9b2868274747779c8c5a"
+    },
+    "pv_forecast": {
+      "filter": 125,
+      "region": "DE",
+      "label": "Photovoltaic forecast generation",
+      "unit": "MWh_per_hour",
+      "index_url": "https://www.smard.de/app/chart_data/125/DE/index_hour.json",
+      "rows": 8760,
+      "start": "2025-01-01 00:00:00+00:00",
+      "end": "2025-12-31 23:00:00+00:00",
+      "sha256": "51684775b22998cee6ec31b49548999c6324ab938bba4ce7c885aefd6b55d2b7"
+    },
+    "day_ahead_price": {
+      "filter": 4169,
+      "region": "DE-LU",
+      "label": "DE/LU day-ahead wholesale price",
+      "unit": "EUR_per_MWh",
+      "index_url": "https://www.smard.de/app/chart_data/4169/DE-LU/index_hour.json",
+      "rows": 8760,
+      "start": "2025-01-01 00:00:00+00:00",
+      "end": "2025-12-31 23:00:00+00:00",
+      "sha256": "a141cb858c6c783874ff33d1ef0c507c0352c729ae29d697a3f1c66fd5e1af3e"
+    }
+  },
+  "merged_rows": 8760,
+  "merged_missing": {
+    "pv_actual": 0,
+    "pv_forecast": 0,
+    "day_ahead_price": 0
+  }
+}

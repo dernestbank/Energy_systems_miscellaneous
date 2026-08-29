@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="820" viewBox="0 0 1300 820">
+<style>
+text {font-family: Arial, sans-serif; fill:#111}
+.h1 {font-size:34px;font-weight:700}
+.sub {font-size:17px}
+.card {fill:#fff;stroke:#222;stroke-width:2;rx:12}
+.k {font-size:17px;font-weight:700}
+.big {font-size:28px;font-weight:700}
+.lab {font-size:17px;font-weight:700}
+.val {font-size:15px}
+.bar {fill:#fff;stroke:#111;stroke-width:2}
+.note {font-size:14px}
+</style>
+<text x="55" y="55" class="h1">Resource Adequacy + ELCC Monte Carlo — Synthetic Validation Case</text>
+<text x="55" y="87" class="sub">13-unit independent-outage fleet | 8,760-hour synthetic load/solar/wind | LOLE-days, EUE and simplified EUE-matched ELCC</text>
+
+<rect x="55" y="125" width="365" height="190" class="card"/>
+<text x="80" y="160" class="k">Outage-model reconciliation</text>
+<text x="80" y="205" class="big">1413.81 MW</text>
+<text x="80" y="230" class="sub">sampled mean vs 1413.75 MW analytical</text>
+<text x="80" y="270" class="big">63.86 MW</text>
+<text x="80" y="295" class="sub">sampled std vs 63.90 MW analytical</text>
+
+<rect x="455" y="125" width="365" height="190" class="card"/>
+<text x="480" y="160" class="k">Multi-seed reliability stability</text>
+<text x="480" y="205" class="big">14.136 d/y</text>
+<text x="480" y="230" class="sub">LOLE mean; CV 0.98% across 5 seeds</text>
+<text x="480" y="270" class="big">662.0 MWh/y</text>
+<text x="480" y="295" class="sub">EUE mean; CV 0.92% across 5 seeds</text>
+
+<rect x="855" y="125" width="390" height="190" class="card"/>
+<text x="880" y="160" class="k">Simplified EUE-matched ELCC stability</text>
+<text x="880" y="205" class="big">23.73 MW solar</text>
+<text x="880" y="230" class="sub">range 23.14–24.32 MW</text>
+<text x="880" y="270" class="big">100.10 MW wind</text>
+<text x="880" y="295" class="sub">range 99.90–100.49 MW</text>
+
+<text x="55" y="355" class="k">Primary 1,000-trial incremental-resource comparison — lower EUE is better</text>
+<text x="110" y="381" class="lab">Firm only</text><rect x="110" y="390" width="610.0" height="42" class="bar"/><text x="735.0" y="418" class="val">674.0 MWh EUE | 14.223 LOLE-days</text><text x="110" y="451" class="lab">+300 MW solar</text><rect x="110" y="460" width="363.2" height="42" class="bar"/><text x="488.2" y="488" class="val">401.3 MWh EUE | 8.585 LOLE-days</text><text x="110" y="521" class="lab">+300 MW wind</text><rect x="110" y="530" width="64.5" height="42" class="bar"/><text x="189.5" y="558" class="val">71.2 MWh EUE | 1.650 LOLE-days</text><text x="110" y="591" class="lab">+300 MW solar + wind</text><rect x="110" y="600" width="38.2" height="42" class="bar"/><text x="163.2" y="628" class="val">42.2 MWh EUE | 1.004 LOLE-days</text>
+
+<text x="55" y="715" class="note">Primary case: firm-only 14.223 LOLE-days/y, 674.0 MWh/y EUE. Combined solar+wind reduces synthetic EUE by 93.7%.</text>
+<text x="55" y="742" class="note">Evidence boundary: synthetic method-development case only; independent hourly outages; no chronological outage durations, transmission, maintenance, storage, correlated weather/outages, or ISO/RTO accreditation claim.</text>
+<text x="55" y="769" class="note">ELCC is simplified EUE-matched capacity value using common random numbers, not a production accreditation result.</text>
+</svg>

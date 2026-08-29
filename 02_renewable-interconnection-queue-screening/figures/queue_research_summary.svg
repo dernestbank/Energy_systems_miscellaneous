@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760">
+<rect width="1100" height="760" fill="white"/>
+<text x="40" y="42" font-family="Arial" font-size="26" font-weight="bold">Queued Up 2026: active clean-energy screening research</text>
+<text x="40" y="75" font-family="Arial" font-size="14">7,598 active non-fossil renewable/storage requests | 1,558.1 GW reported capacity</text>
+<text x="40" y="105" font-family="Arial" font-size="13">Raw workbook fields; no imputation of Berkeley Lab missing hybrid-storage MW. Score is multi-criteria prioritization, not a build probability.</text>
+<text x="40" y="165" font-family="Arial" font-size="14">West (1,394)</text>
+<rect x="280" y="145" width="560.0" height="27" fill="#4b7bec"/>
+<text x="855.0" y="164" font-family="Arial" font-size="13">391.5 GW</text>
+<text x="40" y="223" font-family="Arial" font-size="14">ERCOT (1,690)</text>
+<rect x="280" y="203" width="517.9" height="27" fill="#4b7bec"/>
+<text x="812.9" y="222" font-family="Arial" font-size="13">362.0 GW</text>
+<text x="40" y="281" font-family="Arial" font-size="14">MISO (1,493)</text>
+<rect x="280" y="261" width="391.4" height="27" fill="#4b7bec"/>
+<text x="686.4" y="280" font-family="Arial" font-size="13">273.6 GW</text>
+<text x="40" y="339" font-family="Arial" font-size="14">CAISO (424)</text>
+<rect x="280" y="319" width="267.8" height="27" fill="#4b7bec"/>
+<text x="562.8" y="338" font-family="Arial" font-size="13">187.2 GW</text>
+<text x="40" y="397" font-family="Arial" font-size="14">PJM (1,076)</text>
+<rect x="280" y="377" width="166.2" height="27" fill="#4b7bec"/>
+<text x="461.2" y="396" font-family="Arial" font-size="13">116.2 GW</text>
+<text x="40" y="455" font-family="Arial" font-size="14">SPP (585)</text>
+<rect x="280" y="435" width="161.5" height="27" fill="#4b7bec"/>
+<text x="456.5" y="454" font-family="Arial" font-size="13">112.9 GW</text>
+<text x="40" y="513" font-family="Arial" font-size="14">Southeast (676)</text>
+<rect x="280" y="493" width="104.4" height="27" fill="#4b7bec"/>
+<text x="399.4" y="512" font-family="Arial" font-size="13">73.0 GW</text>
+<text x="40" y="571" font-family="Arial" font-size="14">NYISO (190)</text>
+<rect x="280" y="551" width="38.8" height="27" fill="#4b7bec"/>
+<text x="333.8" y="570" font-family="Arial" font-size="13">27.1 GW</text>
+<text x="40" y="629" font-family="Arial" font-size="14">ISO-NE (70)</text>
+<rect x="280" y="609" width="20.8" height="27" fill="#4b7bec"/>
+<text x="315.8" y="628" font-family="Arial" font-size="13">14.5 GW</text>
+<text x="40" y="690" font-family="Arial" font-size="13">Historical non-leaky known-outcome model time-holdout ROC AUC: 0.616; Brier 0.143.</text>
+<text x="40" y="718" font-family="Arial" font-size="12">Physical transmission feasibility, upgrade cost, deliverability, land/control, financing, and permitting require separate diligence.</text>
+</svg>
