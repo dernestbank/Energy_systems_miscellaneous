@@ -1,3 +1,3 @@
 # Reports
 
-Create technical-memo.md and a recruiter-readable one-page summary after validation.
+Create technical-memo.md and a summary one-page summary after validation.

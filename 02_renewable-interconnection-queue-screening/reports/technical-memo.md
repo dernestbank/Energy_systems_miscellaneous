@@ -12,6 +12,7 @@ The project-level sheet contains 38,201 rows. Because `entity|q_id` is not uniqu
 Active non-fossil renewable/storage requests are screened with five transparent components: interconnection-study maturity (35%), reported capacity (20%, log-scaled), proposed-online timing (20%), regional queue-pressure rank (15%), and source-field data quality (10%). The regional pressure metric is active clean-energy MW divided by historically operational clean-energy MW; it is a queue-load proxy, **not** a physical transmission-constraint model.
 
 A separate logistic known-outcome experiment uses 2000–2016 requests for training and 2017–2020 for time-held-out testing. It is retained as negative evidence and excluded from the ranking because calibration underperformed a constant-rate baseline.
+
 ## Validated results
 The raw active generation total is 1,312.020 GW, reconciling to Berkeley Lab's published 1,312 GW within 0.020 GW. Reported storage totals 552.750 GW versus the publication's ~749 GW because the public project-level workbook explicitly omits imputed storage MW where hybrid component MW is missing.
 

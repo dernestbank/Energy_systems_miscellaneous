@@ -1,26 +1,22 @@
 ---
 title: "Industrial Decarbonization MACC + Pathway Optimizer"
-type: portfolio-project
+type: research-project
 track: Energy Systems, Grid & Quantitative Energy
 status: planned
 created: 2026-08-26
 updated: 2026-08-26
-tags: [portfolio, evidence-building, career]
+tags: [research, reproducibility]
 ---
 # Industrial Decarbonization MACC + Pathway Optimizer
 
-## Start here
+## Project workflow
 1. Read About.md.
-2. Read AGENTS.md completely.
-3. Read SOURCE_SPEC.md.
-4. Execute PLAN.md from the first unchecked item.
-5. Update STATUS.md after meaningful work.
-6. Add only validated claims to EVIDENCE.md.
+2. Read SOURCE_SPEC.md.
+3. Execute PLAN.md from the first unchecked item.
+4. Update STATUS.md after meaningful work.
+5. Add only validated claims to EVIDENCE.md.
 
-## Target roles
-ClimeCo, Ball, industrial sustainability, energy-transition consulting and process-decarbonization roles.
-
-## Gap being closed
+## Technical scope
 marginal abatement cost, decarbonization roadmap, technology prioritization, implementation economics.
 
 ## Workspace map
@@ -28,10 +24,9 @@ marginal abatement cost, decarbonization roadmap, technology prioritization, imp
 - notebooks/ exploratory and reproducible analysis
 - data/ public or clearly labeled synthetic inputs
 - docs/ model/design/goal-scope documentation
-- figures/ recruiter-readable visuals
+- figures/ summary visuals
 - reports/ technical memo and one-page summary
 - tests/ validation, reconciliation and regression checks
 - references/ sources and licensing
 - artifacts/ exported engineering or sustainability deliverables
 - decisions/ scope and design decisions
-- prompts/ reusable agent prompts

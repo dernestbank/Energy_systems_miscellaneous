@@ -2,7 +2,7 @@
 
 Only the natural-gas combustion CO2 factor is externally sourced (EPA).
 All facility loads, grid/waste factors, measure costs and performance assumptions
-are explicit portfolio assumptions.
+are explicit screening assumptions.
 """
 from __future__ import annotations
 from dataclasses import dataclass, asdict

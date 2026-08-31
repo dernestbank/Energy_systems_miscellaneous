@@ -18,7 +18,7 @@ url = (
     '&time-standard=LST'
 )
 out = RAW / 'nasa_power_albany_20260829.csv'
-req = Request(url, headers={'User-Agent':'Mozilla/5.0 portfolio-research'})
+req = Request(url, headers={'User-Agent':'Mozilla/5.0 energy-research'})
 with urlopen(req, timeout=90) as r:
     data = r.read()
 out.write_bytes(data)

@@ -5,15 +5,12 @@ track: Energy Systems, Grid & Quantitative Energy
 status: planned
 created: 2026-08-26
 updated: 2026-08-26
-tags: [portfolio, evidence-building, career]
+tags: [research, reproducibility]
 ---
 # About
 
 ## Purpose
 hybrid renewable-storage dispatch, market participation, curtailment, storage economics.
-
-## Target roles
-NextEra, Pattern, CES, storage/market-optimization roles.
 
 ## Expected tools
 Python, Pyomo, HiGHS or another actually used solver, pandas.
@@ -21,8 +18,8 @@ Python, Pyomo, HiGHS or another actually used solver, pandas.
 ## Evidence boundary
 Keep all claims proportional to completed and validated evidence.
 
-## Hiring-manager test
-A reviewer should be able to identify the decision/question, trace inputs and assumptions, inspect a working method/model, see validation, understand the result in under 60 seconds, and probe the limitations in a technical interview.
+## Review criteria
+A technical reviewer should be able to identify the research question, trace inputs and assumptions, inspect the method, verify validation evidence, and understand the main limitations.
 
-## Publication model
-GitHub is an evidence host when appropriate. Code, engineering drawings, calculations, model exports, reports, datasets, validation artifacts, and documentation are all first-class evidence.
+## Research outputs
+Version control is used to preserve reproducible research outputs. Versioned outputs may include code, engineering drawings, calculations, model exports, reports, datasets, validation artifacts, and documentation.

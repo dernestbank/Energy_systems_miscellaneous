@@ -1,7 +1,7 @@
 # Technical Memo — Resource Adequacy + Simplified ELCC Monte Carlo Study
 
 ## 1. Purpose
-This independent portfolio study demonstrates a transparent single-area probabilistic resource-adequacy workflow using fully synthetic inputs. It quantifies expected shortfall risk with LOLE-days/year and EUE MWh/year, adds solar and wind incrementally, estimates simplified EUE-matched ELCC, and validates the stochastic fleet representation against an analytical capacity-outage benchmark.
+This independent study demonstrates a transparent single-area probabilistic resource-adequacy workflow using fully synthetic inputs. It quantifies expected shortfall risk with LOLE-days/year and EUE MWh/year, adds solar and wind incrementally, estimates simplified EUE-matched ELCC, and validates the stochastic fleet representation against an analytical capacity-outage benchmark.
 
 ## 2. Evidence boundary
 All load, solar, wind and unit-outage assumptions are synthetic method-development inputs. No result is an estimate of an actual utility/ISO reliability level, accredited capacity value, or production planning study.
@@ -65,7 +65,7 @@ Across five independent outage seeds with 500 trials each:
 - EUE standard deviation across seeds: 6.092 MWh/year.
 - EUE CV: 0.92%.
 
-This is sufficiently stable for a portfolio methods demonstration while remaining far below the rigor expected for production reliability accreditation.
+This is sufficiently stable for a methods demonstration while remaining far below the rigor expected for production reliability accreditation.
 
 ## 8. Synthetic weather/load sensitivity
 Three independently seeded synthetic 8,760-hour profile realizations were run using paired outage random numbers within each scenario.
@@ -82,7 +82,7 @@ Final durable validation record:
 - Analytical fleet-moment assertions: passed.
 - 500,000-state sampled-vs-analytical reconciliation: passed.
 - Generated comparison CSV: passed.
-- Recruiter-facing SVG parse check: passed.
+- Reviewer-facing SVG parse check: passed.
 - Three-profile resource non-worsening EUE check: passed.
 
 Software:
@@ -105,4 +105,4 @@ Software:
 - `tests/test_reliability.py`
 
 ## 11. Recommendation
-The project is suitable as portfolio evidence for probabilistic resource-adequacy modeling, Monte Carlo validation, LOLE/EUE analysis, scenario sensitivity and simplified ELCC methodology. Any real planning application should replace all synthetic inputs, model chronological/correlated outage behavior, represent storage and transmission where relevant, and use the exact accreditation/risk metric required by the governing utility or ISO/RTO.
+The project is suitable as research evidence for probabilistic resource-adequacy modeling, Monte Carlo validation, LOLE/EUE analysis, scenario sensitivity and simplified ELCC methodology. Any real planning application should replace all synthetic inputs, model chronological/correlated outage behavior, represent storage and transmission where relevant, and use the exact accreditation/risk metric required by the governing utility or ISO/RTO.

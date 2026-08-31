@@ -25,7 +25,7 @@ Validated baseline:
 ## Measures
 Eight independently screened measures were implemented: electricity efficiency, passive heat recovery, direct process electrification, industrial heat pump, renewable electricity procurement, lower-carbon fuel switching, green-hydrogen substitution, and waste reduction/diversion.
 
-All technology CAPEX, O&M, fuel premiums and performance assumptions are synthetic portfolio assumptions.
+All technology CAPEX, O&M, fuel premiums and performance assumptions are synthetic screening assumptions.
 
 ## Ranked MACC — base synthetic grid
 Positive-abatement measures rank as:
@@ -79,7 +79,7 @@ Final durable validation:
 - Grid-decarbonization sign-change test passed.
 - Eight-row MACC CSV passed.
 - Three-row roadmap CSV passed.
-- Recruiter-facing SVG parsed successfully.
+- Reviewer-facing SVG parsed successfully.
 
 ## Limitations
 This is not an investment-grade energy audit, vendor quote, lifecycle assessment or detailed engineering design. Measure interactions are treated independently; upstream emissions for alternative fuels/hydrogen are excluded; grid and waste factors are synthetic; incentives, taxes, depreciation, financing structures, implementation sequencing and production impacts are excluded.

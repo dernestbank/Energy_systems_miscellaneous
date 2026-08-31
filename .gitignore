@@ -153,3 +153,10 @@ results/local/
 **/data/raw/lbnl_ix_queue_data_file_*.xlsx
 **/data/raw/nyiso_2025_daily/
 **/.venv/
+
+# === Private local workflow / repository maintenance ===
+AGENTS.md
+AGENT_START.md
+scripts/Build-ResearchHistory.ps1
+docs/REPOSITORY_HISTORY.md
+.venv_*/

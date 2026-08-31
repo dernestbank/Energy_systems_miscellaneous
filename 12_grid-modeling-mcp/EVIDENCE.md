@@ -5,15 +5,12 @@ track: Energy Systems, Grid & Quantitative Energy
 status: planned
 created: 2026-08-26
 updated: 2026-08-26
-tags: [portfolio, evidence-building, career]
+tags: [research, reproducibility]
 ---
 # Evidence Record
 
 ## Current status
-NOT RESUME-READY.
-
-## Target roles
-AI + energy systems, utility digital engineering, FDE, grid-modeling and technical software roles.
+NOT VALIDATED.
 
 ## Evidence boundary
 the MCP must expose tested engineering capability; it must not substitute for learning or validating the underlying grid model.
@@ -21,7 +18,7 @@ the MCP must expose tested engineering capability; it must not substitute for le
 ## Verified outputs
 - [ ] Core implementation
 - [ ] Validation
-- [ ] Recruiter-readable visual/artifact
+- [ ] Summary visual/artifact
 - [ ] Technical memo
 - [ ] Reproducible setup
 - [ ] Public repo/demo
@@ -31,17 +28,17 @@ the MCP must expose tested engineering capability; it must not substitute for le
 |---|---:|---|---|
 | TBD | TBD | TBD | TBD |
 
-## Resume-safe bullets
+## Validated findings
 - TBD
 - TBD
 
-## ATS keywords unlocked
+## Implemented technical capabilities
 TBD after implementation.
 
-## 30-second interview explanation
+## Concise summary
 TBD
 
-## 2-minute technical explanation
+## Technical summary
 TBD
 
 ## Limitations

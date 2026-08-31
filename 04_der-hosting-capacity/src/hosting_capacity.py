@@ -1,7 +1,7 @@
 """OpenDSS IEEE-13-node DER hosting-capacity screening model.
 
 Reference feeder is public DSS-Extensions electricdss-tst. DER placements and sizes are
-synthetic portfolio scenarios. Results are screening outputs, not utility planning limits.
+synthetic screening scenarios. Results are screening outputs, not utility planning limits.
 """
 from __future__ import annotations
 from pathlib import Path

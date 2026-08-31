@@ -5,7 +5,7 @@ track: Energy Systems, Grid & Quantitative Energy
 status: planned
 created: 2026-08-26
 updated: 2026-08-26
-tags: [portfolio, evidence-building, career]
+tags: [research, reproducibility]
 ---
 # STATUS
 
@@ -34,4 +34,4 @@ Push validated history to `origin` after local `git log` review.
 ### 2026-08-29
 - SMARD 2025 full-year study validated; technical memo and figures finalized.
 ### 2026-08-26
-- Workspace initialized from portfolio planning source.
+- Workspace initialized from initial project scaffold.

@@ -59,7 +59,7 @@ text {{font-family:Arial,sans-serif;fill:#111}}
 .note {{font-size:14px}}
 </style>
 <text x="50" y="52" class="h1">Industrial Decarbonization MACC + Pathway Screening</text>
-<text x="50" y="84" class="sub">Synthetic representative facility | EPA natural-gas CO2 factor | all technology costs/performance are portfolio assumptions</text>
+<text x="50" y="84" class="sub">Synthetic representative facility | EPA natural-gas CO2 factor | all technology costs/performance are screening assumptions</text>
 <line x1="{zero_x}" y1="145" x2="{zero_x}" y2="695" class="axis"/>
 <text x="{zero_x-42}" y="132" class="note">0 USD/t</text>
 {''.join(items)}
